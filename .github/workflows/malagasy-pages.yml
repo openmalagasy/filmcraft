@@ -39,6 +39,27 @@ jobs:
           unzip -q web-package/filmcraft-web-*.zip -d web-package
           mv web-package/filmcraft-web-*/ site
           test -f site/index.html
+      - name: Let the lang query choose the interface language
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          page = Path('site/index.html')
+          html = page.read_text()
+          shim = (
+              '<script>'
+              '(function(){'
+              'var lang=new URLSearchParams(location.search).get("lang");'
+              'if(!lang)return;'
+              'try{'
+              'Object.defineProperty(Navigator.prototype,"languages",{get:function(){return [lang];},configurable:true});'
+              'Object.defineProperty(Navigator.prototype,"language",{get:function(){return lang;},configurable:true});'
+              '}catch(e){}'
+              '})();'
+              '</script>'
+          )
+          html = html.replace('<head>', '<head>' + shim, 1)
+          page.write_text(html)
+          PY
       - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         with:
           path: site
