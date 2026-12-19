@@ -1,0 +1,58 @@
+name: Malagasy pages demo
+
+on:
+  push:
+    branches: [malagasy-interface]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: malagasy-pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  web:
+    if: github.repository == 'openmalagasy/filmcraft' && github.ref == 'refs/heads/malagasy-interface'
+    uses: storytold/craft-common-actions/.github/workflows/gate.yml@main
+    with:
+      cache-name: malagasy-web
+      main-ci-interval-minutes: 0
+      targets: wasm32-unknown-unknown
+      tools: ""
+      craft-fonts-ref: b076417b5880bd4154bd22f00695b1d28c6bea83
+      command: bash packaging/web/package.sh
+      artifact-name: filmcraft-malagasy-web
+      artifact-path: dist/release/filmcraft-web-*.zip
+
+  pages-bundle:
+    needs: web
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: filmcraft-malagasy-web-ubuntu-24.04
+          path: web-package
+      - name: Extract the static site
+        run: |
+          unzip -q web-package/filmcraft-web-*.zip -d web-package
+          mv web-package/filmcraft-web-*/ site
+          test -f site/index.html
+      - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+        with:
+          path: site
+
+  deploy:
+    needs: pages-bundle
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - name: Publish the demo
+        id: pages
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
