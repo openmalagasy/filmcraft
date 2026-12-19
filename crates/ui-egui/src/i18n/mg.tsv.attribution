@@ -1,0 +1,8 @@
+asset:        mg.tsv
+title:        Malagasy interface translation catalog
+author:       FilmCraft and Craft i18n contributors
+source:       English FilmCraft interface keys; shared Malagasy terminology from openmalagasy/craft-i18n at 4b1872b9642f28a0e409c62fd56e029b4d9a424c and openmalagasy/gridcraft at a5953b1f
+license:      MIT OR Apache-2.0
+license-file: LICENSE-MIT and LICENSE-APACHE
+added:        2026-12-19
+notes:        Machine-assisted draft from English. Native-speaker review pending.

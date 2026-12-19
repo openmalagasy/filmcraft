@@ -247,6 +247,7 @@ pub(super) static CATEGORIES: &[Category] = &[
                     ("es", "Español"),
                     ("fr", "Français"),
                     ("it", "Italiano"),
+                    ("mg", "Malagasy"),
                     ("pl", "Polski"),
                     ("pt-br", "Português (Brasil)"),
                     ("sv", "Svenska"),

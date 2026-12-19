@@ -1,0 +1,2758 @@
+# Malagasy (mg) interface catalog. Machine-assisted draft from English sources.
+# Missing keys show in English. See ATTRIBUTION.md for provenance.
+@id	language.name	Malagasy
+
+	   Blur	   Manjavozavo
+	   Opacity	   Taha tsy mangarahara
+	   Size	   Habe
+	   Template: {name}	   Endrika: {name}
+	  (none)	  (tsy misy)
+	 (removed from {list})	 (Nesorina tamin'ny {list})
+	 (unavailable)	 (tsy misy)
+	 ({ch} output channels)	 ({ch} fantsona fivoahana)
+	 and 	 sy 
+	 seconds	 segondra
+	 stops	 mijanona
+	 · {time} left	 · {time} sisa
+	% of all commits	% amin'ny fanekena rehetra
+	(Custom)	(Natao)
+	(RGB) Input Black Level	(RGB) Ampidiro Black Level
+	(RGB) Input White Level	(RGB) Ampidiro Ambaratonga fotsy
+	(empty)	(foana)
+	(no audio)	(tsy misy audio)
+	(no clip selected)	(tsy misy clip voafantina)
+	(no clips)	(tsy misy clip)
+	(no sequence)	(tsy misy filaharana)
+	(no sequences)	(tsy misy sequence)
+	0 fastest, 8 smallest	0 haingana indrindra, 8 kely indrindra
+	1 file	Takelaka data 1
+	10-bit color	10-bit loko
+	16 bit	Vidiny 16
+	24 bit	Vidiny 24
+	29.97 fps Non Drop-Frame	29.97 fps tsy mitete-frame
+	32 bit	Vidiny 32
+	5.1 Mixdown Type	Ireo singa mifandraika amin'ny 5.1
+	5.1 panner (drag the puck; double-click: front centre)	5.1 panner (tarika ny puck; kitiho indroa: eo afovoany)
+	59.94 fps Non Drop-Frame	59.94 fps tsy mitete-frame
+	A boxed label with a round pointer; move the label and the pointer follows.	Etikety misy boaty misy tondro boribory; afindrao ny marika ary manaraka ny tondro.
+	A clean-room, pure-Rust non-linear video editor. Part of the ArtCraft family.	Efitrano madio, madio-Rust tonian-dahatsary tsy misy tsipika. Ireo singa mifandraika amin'ny ArtCraft
+	A cut sequence with transitions, effects and music	Fitohizana tapaka miaraka amin'ny fifindrana, vokatra ary mozika
+	A file dialog is already open	Efa misokatra ny fifanakalozan-dresaka iray
+	A news-style line that crawls in from the right and leaves at the left.	Andalana amin'ny fomba vaovao izay mandady miankavanana ary miala eo ankavia.
+	A range marker needs a positive duration	Mila faharetana tsara ny fanamarihan-tany
+	A rounded tag that fits its text, with a status dot.	Tag boribory mifanentana amin'ny lahatsorany, misy teboka sata.
+	A title on a rounded card with a soft shadow.	Lohateny amin'ny karatra boribory misy aloka malefaka.
+	AV1 1920×1080, VBR 1 pass, 14 Mbps target, AAC 320 kbps	AV1 1920×1080, VBR 1 pass, 14 Mbps kendrena, AAC 320 kbps
+	AV1 3840×2160, VBR 1 pass, 35 Mbps target, AAC 320 kbps	AV1 3840×2160, VBR 1 pass, 35 Mbps kendrena, AAC 320 kbps
+	AV1 needs a hardware encoder; none was found on this machine, and FilmCraft has no software AV1 encoder yet.	AV1 dia mila encoder fitaovana; tsy nisy hita tao amin'ity milina ity, ary FilmCraft dia mbola tsy manana rindrambaiko AV1 encoder.
+	About	Mombamomba
+	About FilmCraft	Ireo singa mifandraika amin'ny FilmCraft
+	Accent Color	Loko accent
+	Accessible color contrast	Mifanohitra loko azo idirana
+	Action Safe Area	Faritra Safe Action
+	Action and Title Safe Areas	Faritra azo antoka momba ny hetsika sy ny lohateny
+	Action-Safe Margin	Sisiny azo antoka amin'ny hetsika
+	Action:	Hetsika:
+	Adaptive ({bpp} bits per pixel)	Adaptive ({bpp} bit isaky ny piksel)
+	Add	Ampiana
+	Add Audio Submix Track	Ampio ny Audio Submix Track
+	Add Caption at Playhead	Ampio caption amin'ny Playhead
+	Add Chapter Marker…	Ampio marika toko…
+	Add Color Grading to clip	Ampio ny fanasokajiana loko amin'ny clip
+	Add Custom Color	Ampio loko manokana
+	Add Edit to All Tracks	Ampio Edit amin'ny Tracks rehetra
+	Add Flash Cue Marker…	Ampio Flash Cue Marker…
+	Add Frame Hold	Ampio Frame Hold
+	Add Guide…	Ampio mpitari-dalana…
+	Add Marker	Ampio Marker
+	Add Marker (M)	Ampio marika (M)
+	Add New Caption Track…	Manampia rindran-tsoratra vaovao…
+	Add Property…	Ampio fananana…
+	Add Range Marker	Ampio marika marika
+	Add Range Marker to In and Out	Ampio marika isan-karazany amin'ny In sy Out
+	Add Track	Ampio ny Track
+	Add Tracks	Ampio Tracks
+	Add Tracks…	Ampio Track…
+	Add a timecode row	Manampia andalana kaody fotoana
+	Add and apply	Ampio ary ampiharo
+	Add another shortcut	Manampia hitsin-dàlana hafa
+	Add audio submix tracks	Ampio hira submix feo
+	Add audio tracks	Manampia raki-peo
+	Add caption at playhead	Ampio caption amin'ny playhead
+	Add captions	Manampia lohateny
+	Add color	Ampio loko
+	Add custom color	Ampio loko manokana
+	Add custom color…	Ampio loko mahazatra…
+	Add keyframe	Ampio keyframe
+	Add media to your project. Drop files or folders anywhere in the window, or choose a source below.	Ampio media amin'ny tetikasanao. Alefaso ny rakitra na lahatahiry na aiza na aiza ao amin'ny varavarankely, na mifidiana loharano iray eto ambany.
+	Add to favorites	Ampio amin'ny favori
+	Add tracks automatically when editing source clips onto the Timeline	Ampio ho azy ny dian-tongotra rehefa manitsy ireo rakitsary loharano ao amin'ny Timeline
+	Add video tracks	Ampio rindran-tsary
+	Add/Remove Keyframe	Ampio/Esory ny Keyframe
+	Added to the export queue	Nampidirina amin'ny filaharana fanondranana
+	Additional Scale	Mizana fanampiny
+	Additive Dissolve	Additive levona
+	Additive Dissolve (Legacy)	Additive Dissolve (Lova)
+	Adjust	Ahitsy
+	Adjust Gain by:	Ahitsio ny tombony amin'ny:
+	Adjustment Layer…	Layer fanitsiana…
+	Adjustments	Fanitsiana
+	Advanced	Safidy mandroso
+	After {name}	Sary {name}
+	Aggressive	Mahery setra
+	Align	Alahatra
+	Align Bottom	Ahitsio Ambany
+	Align Center Horizontally	Ampifanaraho mitsivalana ny afovoany
+	Align Center Vertically	Arindra mitsangana mitsangana
+	Align Left	Alahatra ankavia
+	Align Right	Alahatra ankavanana
+	Align Timecode	Ahitsio Timecode
+	Align Top	Ahitsio Ambony
+	Align and Transform	Mampifanaraka sy manova
+	Align center	Alaharo eo afovoany
+	Align left	Alahatra ankavia
+	Align right	Alahatra ankavanana
+	Align to Grid	Ampifanaraho amin'ny Grid
+	Align to Selection	Ampifanaraho amin'ny Selection
+	Align to Video Frame	Ampifanaraho amin'ny Video Frame
+	Align to Video Frame as Group	Ampifanaraho amin'ny Video Frame ho vondrona
+	Alignment	Fampilaharan-tsoratra
+	All	Rehetra
+	All Cameras	Cameras rehetra
+	All Caps	Sorabaventy avokoa
+	All Categories	Ny sokajy rehetra
+	All Empty Tracks	Tracks foana rehetra
+	All Events	Hetsika rehetra
+	All Intra	Intra rehetra
+	All Panels	Panel rehetra
+	All lines	Andalana rehetra
+	All markers are hidden by the colour filter.	Ny marika rehetra dia nafenin'ny sivana loko.
+	All media is online.	Ny haino aman-jery rehetra dia an-tserasera.
+	Allow Duplicate Media During Project Import	Avelao ny haino aman-jery duplicate mandritra ny fanafarana tetikasa
+	Allow Selection tool to choose Roll and Ripple trims without modifier key	Avelao ny fitaovana Selection hisafidy ny Roll sy Ripple trims tsy misy lakile modifier
+	Allow current tool to change trim type of previously selected edit point	Avelao ny fitaovana amin'izao fotoana izao hanova ny karazana trim-pamokarana ny teboka fanitsiana nofantenana teo aloha
+	Allow duplicate media during project import	Avelao ny haino aman-jery duplikat mandritra ny fanafarana tetikasa
+	Alpha	Alfa
+	Alpha Glow	Alfa Glow
+	Always Deinterlace	Deinterlace foana
+	Always import embedded CEA-708 closed captions with wide aspect.	Manafatra hatrany CEA-708 kabary mihidy misy lafiny midadasika.
+	Always override audio tags	Avereno foana ny marika audio
+	Ambience	Ambiance
+	Ambience Light Color	Loko maivana ambiance
+	Amount	Vola
+	Amount of Noise	Haben'ny tabataba
+	Amount to Decolor	Vola amin'ny Decolor
+	Amount to Tint	Vola amin'ny Tint
+	Amplitude and Compression	Amplitude sy Compression
+	An earlier start failed with the default graphics. Updating the graphics driver usually fixes this.	Ny fanombohana teo aloha dia tsy nahomby tamin'ny sary mahazatra. Ny fanavaozana ny mpamily grafika matetika dia manamboatra izany.
+	Analog Delay	Fahatarana Analog
+	Analyze	Mamakafaka
+	Analyze all imported media to search for visuals or audio	Fakafakao ny haino aman-jery rehetra nafarana hikaroka sary na feo
+	Anchor	Vatofantsika
+	Anchor Point	Vatofantsika Point
+	Anchor point	teboka vatofantsika
+	Anchor to Out Point	Vatofantsika mankany amin'ny Out Point
+	Animate zoom, scrolling and menus	Animate zoom, scrolling ary menus
+	Animated GIF	GIF Animated
+	Animated GIF 640×360	GIF Animated 640×360
+	Animation	Sarimiaina
+	Antialiasing for Best Quality	Antialiasing ho an'ny kalitao tsara indrindra
+	Appearance	Fisehoana
+	Appearance Mode	Fomba fijery
+	Appearance Settings…	Fikirana fisehoana…
+	Appearance…	Fisehoana…
+	Apple ProRes 4444 with Alpha	Apple ProRes 4444 miaraka amin'ny Alpha
+	Application	Fampiharana
+	Application shortcuts work whatever panel has focus	Ny hitsin-dàlana fampiharana dia miasa na inona na inona tontonana misy fifantohana
+	Apply	Ampiharina
+	Apply Audio Transition	Ampiharo Audio Transition
+	Apply Color Grading Preset	Ampiharo preset fanasokajiana loko
+	Apply Default Audio Transition	Ampiharo Default Audio Transition
+	Apply Default Transitions	Ampiharo ny Tetezamita Default
+	Apply Default Transitions to Selection	Ampiharo ny Tetezamita Default amin'ny Fifantenana
+	Apply Default Transitions to Selection (Shift+D)	Ampiharo ny Tetezamita Default amin'ny fifantenana (Shift+D)
+	Apply Default Video Transition	Ampiharo ny Default Video Transition
+	Apply Guide Template	Ampiharo ny Template Guide
+	Apply Match	Ampiharo ny lalao
+	Apply Video Transition	Ampiharo ny Video Transition
+	Apply a cut at each detected cut point	Asio tapaka isaky ny teboka tapaka hita
+	Apply to Selected Clips	Ampiharo amin'ny Clip voafantina
+	Are you sure you want to discard your changes to '{file}'?	Tena tianao hanariana ny fanovanao '{file}' ve ianao?
+	Arrange	Mandamina
+	ArtCraft Website	Ampahany ArtCraft
+	As shot: {temperature} K, tint {tint}	Araka ny voatifitra: {temperature} K, loko {tint}
+	Assembly	Fivoriambe
+	Assign an audio type to the selection:	Manendre karazana feo amin'ny fifantenana:
+	Assign {key} to {command}	Antsoy ny {key} ho {command}
+	At Startup	Ao amin'ny Startup
+	At Unnumbered Markers	Amin'ny marika tsy voaisa
+	At playback end, return to beginning when restarting playback	Amin'ny fiafaran'ny playback, miverena any amin'ny fiandohana rehefa mamerina ny playback
+	Attach Proxies…	Ampifandraiso ireo proxy…
+	Attack	Fanafihana
+	Attempt to force hardware to document sample rate	Andramo hanery ny fitaovana handrakitra ny tahan'ny santionany
+	Audio	Feo
+	Audio Channels…	Fantsona Audio…
+	Audio Duration	Faharetan'ny Audio
+	Audio File Format:	endrika rakitra audio:
+	Audio Format	Format Audio
+	Audio Gain…	Mahazo Audio…
+	Audio Hardware	Fitaovana Audio
+	Audio Hardware…	Hardware Audio…
+	Audio Meters	Audio Meter
+	Audio Names	Anarana Audio
+	Audio Only	Audio ihany
+	Audio Options	Safidy Audio
+	Audio Previews:	Previews Audio:
+	Audio Samples	Santionany Audio
+	Audio Track Mixer menu	Menu Mixer Track Audio
+	Audio Transition Default Duration	Faharetan'ny Tetezam-peo Default
+	Audio Usage	Fampiasana Audio
+	Audio analysis:	Famakafakana feo:
+	Audio effects	Effet audio
+	Audio only	Audio ihany
+	Audio output failed: playing without sound (check Settings > Audio Hardware)	Tsy nahomby ny famoahana feo: milalao tsy misy feo (jereo ny Settings > Hardware Audio)
+	Audio output failed: playing without sound (check Settings ▸ Audio Hardware)	Tsy nahomby ny famoahana feo: milalao tsy misy feo (jereo ny Settings ▸ Hardware Audio)
+	Audio output is not responding: playing without sound (check Settings > Audio Hardware)	Tsy mamaly ny famoahana feo: milalao tsy misy feo (jereo ny Settings> Hardware Audio)
+	Audio output is not responding: playing without sound (check Settings ▸ Audio Hardware)	Tsy mamaly ny famoahana feo: milalao tsy misy feo (jereo ny Settings ▸ Audio Hardware)
+	Audio…	Feo…
+	Author	Mpanoratra
+	Auto	Ho azy
+	Auto (system)	Auto (rafitra)
+	Auto Gate	Vavahady Auto
+	Auto Makeup	Makeup Auto
+	Auto Save also saves the current project(s)	Mitahiry ny tetikasa ankehitriny koa ny Auto Save
+	Auto Save…	Tehirizo ho azy…
+	Auto Tone Map Media (HDR and log into SDR)	Auto Tone Map Media (HDR ary midira ao amin'ny SDR)
+	Auto tone map media (HDR and log into SDR)	Auto tone map media (HDR ary midira ao amin'ny SDR)
+	Auto-Adjust Multi-Camera Playback Quality	Ampifanaraho ho azy ny kalitao famerenan'ny fakan-tsary maro
+	Auto-saves go to: {dir}	Mandehana any amin'ny: {dir}
+	Auto-tag audio types in the timeline	Karazana feo auto-tag ao amin'ny fandaharam-potoana
+	Auto-transcribe all imported clips	Adikao ho azy ny clip rehetra nafarana
+	Auto-transcribe only clips in sequences	Adikao ho azy ireo clip amin'ny filaharana ihany
+	Automatch Time	Fotoana Automatch
+	Automate To Sequence	Automate to sequence
+	Automate to Sequence	Automatic mankany amin'ny Sequence
+	Automate to Sequence…	Manao mandeha ho azy amin'ny filaharana…
+	Automatic	Ho azy
+	Automatically Hide Dependent Clips	Afeno ho azy ireo clips miankina
+	Automatically Save Every	Tehirizo ho azy ny tsirairay
+	Automatically delete cache files older than	Fafao ho azy ny rakitra cache efa antitra noho
+	Automatically delete oldest cache files when cache exceeds	Fafao ho azy ny rakitra cache tranainy indrindra rehefa mihoatra ny cache
+	Automatically refresh growing files	Havaozy ho azy ireo rakitra mitombo
+	Automatically resume playback for growing files in Source Monitor	Tohizo ho azy ny playback ho an'ny fitomboan'ny rakitra ao amin'ny Source Monitor
+	Automatically save projects	Tehirizo ho azy ny tetikasa
+	Automatically transcribe clips	Mandika ho azy ireo clips
+	Average Data Rate	Salan'ny angona antonony
+	Avid-style OP-Atom: DNxHR HQ picture file plus one 24-bit 48 kHz PCM file per channel (_A1, _A2…)	OP-Atom endrika mazoto: rakitra sary DNxHR HQ miampy rakitra 24-bit 48 kHz PCM isaky ny fantsona (_A1, _A2…)
+	BMP Sequence	BMP sequence
+	Background	Lafika
+	Background Color	Loko lafika
+	Background Corner Radius	Radius an-joron'ny background
+	Background Opacity	Opacity ambadika
+	Background Size	Haben'ny background
+	Background fill	Famenoana ambadika
+	Balanced Voice	Feo voalanjalanja
+	Band 1	Ampahany 1
+	Band 2	Ampahany 2
+	Band 3	Ampahany 3
+	Band 4	Ampahany 4
+	Band 5	Ampahany 5
+	Band {n}	Ampahany {n}
+	Barn Doors	Varavarana Barn
+	Bars and Tone	Bars sy Tone
+	Bars and Tone…	Bars sy Tone…
+	Basic 3D	3D fototra
+	Basic Correction	Fanitsiana fototra
+	Before First Track	Alohan'ny Track Voalohany
+	Begin Text Editing for a Graphic Layer	Atombohy ny fanitsiana lahatsoratra ho an'ny sosona sary
+	Begins With	Manomboka Amin'ny
+	Behind	ao ambadika
+	Bin From Selection	Biby avy amin'ny Selection
+	Bin: {name}	Ampahany : {name}
+	Binary assets added	Niampy fananana binary
+	Binary assets removed	Nesorina ny fananana binary
+	Bins	Biby
+	Bits per Sample:	Bit isaky ny santionany:
+	Black	Mainty
+	Black and white	Mainty sy fotsy
+	Black and white with crushed blacks and strong contrast	Mainty sy fotsy miaraka amin'ny mainty potipotika ary mifanohitra mafy
+	Blacks	Mainty
+	Bleach-bypass style: desaturated with hard contrast	Fomba bleach-bypass: désaturated miaraka amin'ny fifanoherana mafy
+	Blend	Afangaro
+	Blend With Original	Afangaro amin'ny Original
+	Blending Mode	Fomba fampifangaroana
+	Block Height	Block Haavo
+	Block Size	Haben'ny sakana
+	Block Width	sakany sakany
+	Blue	Manga
+	Blue-Blue	Manga-manga
+	Blue-Green	Manga-maitso
+	Blue-Red	Manga-mena
+	Blur	Manjavozavo
+	Blur Amount	Habetsan'ny blur
+	Blur Dimensions	Manjavozavo refy
+	Blur Dissolve	Manjavozavo levona
+	Blur In	Manjavozavo In
+	Blur Length	Manjavozavo Halava
+	Blur Out	Manjavozavo
+	Blurriness	Manjavozavo
+	Border	Sisiny
+	Border Color	Loko sisintany
+	Border Width	Sakan'ny sisintany
+	Borders	Sisiny
+	Bottom	Ambany
+	Bottom Center	Ambany afovoany
+	Bottom Left	Ambany ankavia
+	Bottom Right	Ambany havanana
+	Box Color	Loko boaty
+	Branching	Sampana
+	Breakout to Mono	Hiverina any amin'ny Mono
+	Breakout to mono	Hiverina any amin'ny mono
+	Bright Air	Rivotra Mamirapiratra
+	Brightens inside a feathered circular mask	Mamirapiratra ao anaty saron-tava boribory volom-borona
+	Brightness	Famirapiratana
+	Brightness & Contrast	Famirapiratana & fifanoherana
+	Bring Forward	Ento mandroso
+	Bring to Front	Hiverina any amin'ny Front
+	Browse	Tsidiho
+	Browse files…	Hijery rakitra…
+	Browse…	Tsidiho…
+	Brush Position	Toerana borosy
+	Brush Size	Haben'ny borosy
+	Brush Spacing (secs)	Ny elanelan'ny borosy (seg)
+	Brush Strokes	Kapoka borosy
+	Bubbles	bubbles
+	Bump Height	Haavo bump
+	Burn Captions Into Video	Ampidiro ao anaty vidéo ny lohateny
+	Burn Chroma	Handoro Chroma
+	Burn Color	Loko mandoro
+	Butt cap	satroka vody
+	Button Editor	Tonian-dahatsoratra
+	CEA-608	Sary CEA-608
+	CEA-708	Sary CEA-708
+	CQP (constant quantizer)	CQP (famantarana tsy tapaka)
+	CRF (constant quality)	CRF (kalitao tsy tapaka)
+	Cache analysis results for re-use	Vokatry ny famakafakana cache ho an'ny fampiasana indray
+	Calculate	Kajina
+	Callout – Pointer	Callout - tondro
+	Callout – Tag	Famaritana - Tag
+	Camera 1	Fakan-tsary 1
+	Camera Blur	Fakantsary Blur
+	Camera Names	Anarana fakan-tsary
+	Cameras shown in the Multi-Camera view (uncheck to hide).	Fakan-tsary aseho amin'ny fijery Multi-Camera (esory ny marika raha hanafina).
+	Cancel	Aoka ihany
+	Cancel Dynamic Trim	Manafoana Dynamic Trim
+	Cancel Queued Export	Foana ny fanondranana nilahatra
+	Cancelled	Nofoanana
+	Cannot open {dir}: {e}	Tsy afaka manokatra {dir}: {e}
+	Capitalisation	Capitalization
+	Caption Export Settings	Fikirana fanondranana lohateny
+	Caption track options	Safidy an-tsoratra
+	Captions and Graphics	Soso-kevitra sy sary
+	Capture	Misambotra
+	Capture Format:	Fomba fisamborana:
+	Captured View:	Fijery azo:
+	Captured and Generated:	Nalaina sy novokarina:
+	Caribbean	Karaiba
+	Case Sensitive	Case saro-pady
+	Category:	Sokajy:
+	Cathedral	Katedraly
+	Cell Pattern	Modely sela
+	Center	Afovoany
+	Center Align Text	Text Align Center
+	Center Channel Pan	Centre Channel Pan
+	Center Gradient	Centre Gradient
+	Center Horizontally	Centre horizontally
+	Center Input	Fampidirana afovoany
+	Center Left	afovoany havia
+	Center Out	Afo afovoany
+	Center Point (Latitude)	Centre Point (Latitude)
+	Center Point (Longitude)	Tendro afovoany (Longitude)
+	Center Right	Afovoany havanana
+	Center Split	Fizarana afovoany
+	Center Vertically	afovoany mitsangana
+	Center align text	Ampifanaraho afovoany ny lahatsoratra
+	Center at Cut	Foibe ao amin'ny Cut
+	Center of Sphere	Foiben'ny Sphere
+	Centred credits that roll up from below the frame and leave at the top.	Credits afovoany izay mihodinkodina avy eo ambanin'ny frame ary miala eo an-tampony.
+	Change Sequence Settings	Hanova ny filaharana
+	Change the sequence to match the clip's settings?	Hanova ny filaharana hifanaraka amin'ny firafitry ny clip?
+	Change to Color	Hanova ny loko
+	Changes are copied in the background a moment after each edit. If FilmCraft quits unexpectedly, they are offered the next time it starts.	Adika ao ambadika ny fanovana indray mandeha aorian'ny fanovana tsirairay. Raha miala tsy nampoizina ny FilmCraft dia atolotra amin'ny manaraka izy ireo manomboka.
+	Channel Format:	Endrika fantsona:
+	Channel Volume	Volan'ny fantsona
+	Chapter	Toko
+	Chapter Marker	Mpimarika Toko
+	Check for Updates…	Hamarino raha misy fanavaozana…
+	Checking for updates…	Mijery fanavaozana…
+	Chinese	Sinoa
+	Choke	Kenda
+	Choose Color…	Mifidiana loko…
+	Choose color with system picker	Mifidiana loko miaraka amin'ny mpanangona rafitra
+	Chromatic Aberration (Blue)	Fiovaovan'ny Chromatic (manga)
+	Chromatic Aberration (Green)	Fiovaovan'ny Chromatic (maitso)
+	Chromatic Aberration (Red)	Fiovaovan'ny Chromatic (Mena)
+	Clarity	Fahazavana
+	Clean Combo	Combo madio
+	Clean Up Noisy Dialogue	Manadio Resadresaka Mitabataba
+	Clear	Fafana
+	Clear (Delete)	Fafao (fafa)
+	Clear All	Fafana daholo
+	Clear All Events	Fafao ny hetsika rehetra
+	Clear Audio Type	Karazana feo mazava
+	Clear Edit Point Selection	Fadio ny safidin'ny teboka fanitsiana
+	Clear Finished	Clear Vita
+	Clear Finished Exports	Fafao ny fanondranana vita
+	Clear In and Out	Hazavao ny anatiny sy ivelany
+	Clear Markers	Famaritana mazava
+	Clear Muddiness	Clear Mudiness
+	Clear Poster Frame	Hazo afisy mazava
+	Clear Recent Directories	Fadio ny lahatahiry vao haingana
+	Clear Recent Files	Fafana ny lisitry ny rakitra vao nosokafana
+	Clear Selected Marker	Fafao ny marika voafantina
+	Clear Transition	Tetezamita mazava
+	Cleared {n} shortcut(s) of {command}	Voafafa {n} hitsin-dàlana (s) an'ny {command}
+	Click a command's Shortcut cell and press keys to assign it; + adds another shortcut.	Kitiho ny cellule Shortcut an'ny baiko ary tsindrio ny fanalahidy hanendry azy; + manampy hitsin-dàlana hafa.
+	Click a key on the keyboard to see its shortcuts	Kitiho ny fanalahidy iray eo amin'ny klavier raha te hahita ny hitsin-dàlana
+	Click in the Program monitor to place mask points (drag for curves); click the first point or press Enter to close	Kitiho ao amin'ny Program monitor mba hametrahana teboka saron-tava (tarika ho an'ny curves); tsindrio ny teboka voalohany na tsindrio ny Enter raha hanakatona
+	Click to select all clips to the left in all tracks. Shift-click for a single track.	Kitiho raha hifidy ny clip rehetra miankavia amin'ny lalana rehetra. Tsindrio Shift ho an'ny lalana tokana.
+	Click to select all clips to the right in all tracks. Shift-click for a single track.	Kitiho raha hifidy ny clip rehetra miankavanana amin'ny lalana rehetra. Tsindrio Shift ho an'ny lalana tokana.
+	Click to select, or click in empty space and drag to marquee select. Use Shift, Alt, and Ctrl for other options.	Kitiho raha hisafidy, na tsindrio eo amin'ny toerana tsy misy na inona na inona ary tadiavo mba hisafidianana marika. Ampiasao ny Shift, Alt, ary Ctrl ho an'ny safidy hafa.
+	Click to select, or click in empty space and drag to marquee select. Use Shift, Opt, and Cmd for other options.	Kitiho raha hisafidy, na tsindrio eo amin'ny toerana tsy misy na inona na inona ary tadiavo mba hisafidianana marika. Ampiasao ny Shift, Opt, ary Cmd ho an'ny safidy hafa.
+	Click to split a clip. Shift-click to split all tracks.	Kitiho raha hizara clip. Shift-tsindrio hanasaraka ny lalana rehetra.
+	Click to zoom in; Alt-click to zoom out.	Kitiho raha te-hanao zoom in; Alt-tsindrio mba hivoahana.
+	Click to zoom in; Opt-click to zoom out.	Kitiho raha te-hanao zoom in; Tsindrio ny hivoahana.
+	Client	mpanjifa
+	Clip	Sombin-dahatsary
+	Clip Channel Format:	endrika fantsona Clip:
+	Clip Mismatch Warning	Fampitandremana tsy mifanaraka amin'ny clip
+	Clip Name	Anaran'ny Clip
+	Clip Name:	Anaran'ny Clip:
+	Clip Names	Anaran'ny Clip
+	Clip Names and Markers	Anaran'ny Clip sy marika
+	Clip Overlap:	Clip mifanindry:
+	Clip Size	Haben'ny Clip
+	Clip Speed / Duration	Hafainganam-pandeha / Faharetana
+	Clip Volume	Volume Clip
+	Clock Wipe	Famafana ny famantaranandro
+	Clock Wipe (Legacy)	Famafana famantaranandro (Lova)
+	Clockwise	Manaraka ny famantaranandro
+	Close	Akatona
+	Close All	Akatona daholo
+	Close All Other Projects	Akatona ny tetikasa hafa rehetra
+	Close All Projects	Akatona ny tetikasa rehetra
+	Close Bin	Akatona Bin
+	Close Gap	Akatona ny Gap
+	Close Other Timeline Panels	Akatona ny takelaka hafan'ny Timeline
+	Close Panel	Akatona ny Panel
+	Close Project	Akatona ny tetikasa
+	Close Sequence	Akatona Filaharana
+	Closed Captions	Captions mihidy
+	Cold Mono	Mangatsiaka Mono
+	Collect Files and Copy to New Location	Angony ny rakitra ary adika any amin'ny toerana vaovao
+	Color	Loko
+	Color & Alpha	Loko & Alfa
+	Color 1	Ny loko 1
+	Color 2	Ny loko 2
+	Color 3	Ny loko 3
+	Color 4	Ny loko 4
+	Color Burn	Loko may
+	Color Channel	Loko Channel
+	Color Correction	Fanitsiana loko
+	Color Distortion	Fanimbana loko
+	Color Grading	Fandanjalanjana ny lokon’ny lahatsary
+	Color Grading Preset Thumbnails	Thumbnails preset fametahana loko
+	Color Grading Presets	Famaritana ny loko preset
+	Color Grading Section	Fizarana fanombanana ny loko
+	Color Key	Loko lakile
+	Color Management · {n} item	Fitantanana loko · {n} entana
+	Color Management · {n} items	Fitantanana loko · {n} entana
+	Color Management…	Fitantanana loko…
+	Color Match	Loko mifanandrify
+	Color Matte Color	Loko matte
+	Color Matte…	Loko matte…
+	Color Replace	Soloy loko
+	Color Theme	Lohahevitra loko
+	Color To Leave	Loko Hiala
+	Color Tolerance	Fandeferana loko
+	Color Wheels & Match	Kodiarana miloko & lalao
+	Color picker	Mpifidy loko
+	Color selected markers	Loko marika voafantina
+	Color/Black	Loko/mainty
+	Color/Gray	Loko/Volafotsy
+	Color:	loko:
+	Color…	Loko…
+	Colour	loko
+	Colour Space	Color Space
+	Column order	Filaharana tsanganana
+	Columns	Tsanganana
+	Command	Didy
+	Commands:	Baiko:
+	Comment	Fanehoan-kevitra
+	Comments:	Hevitra:
+	Commits	Manome
+	Community	Fiaraha-monina
+	Company	Orinasa
+	Comparison	fampitahana
+	Comparison View	Fijery fampitahana
+	Complexity	Sarotra
+	Composite In Back	Composite ao ambadika
+	Composite In Front	Composite eo anoloana
+	Composite Using	Fampiasana Composite
+	Composite Video	Video Composite
+	Composite in Linear Color	Composite amin'ny loko Linear
+	Composite on Original	Composite amin'ny Original
+	Composite on the GPU when available	Composite amin'ny GPU rehefa misy
+	Compound Blur	Tafiditra Blur
+	Compression Before Clipping	Compression alohan'ny clipping
+	Compression Level	Ambaratonga famatrarana
+	Configure…	Tefeo…
+	Conflict: {key} is assigned to {commands} ({ctx})	Fifandirana: {key} dia voatendry ho {commands} ({ctx})
+	Consolidate Duplicates	Consolidated duplicates
+	Consolidate and Transcode	Consolidate sy Transcode
+	Constant Gain	Tombontsoa tsy tapaka
+	Constant Power	Hery tsy miova
+	Containers	Kaontenera
+	Contains	Ahitana
+	Contains:	misy:
+	Continue	Tohizina
+	Continuous	Mitohy
+	Contrast	Mifanohitra
+	Contributors	Mpandray anjara
+	Conversion Type	Karazana fiovam-po
+	Convert to Master Clip	Hiova ho Master Clip
+	Cool Blue	Manga mangatsiatsiaka
+	Cool, desaturated and punchy	Mangatsiatsiaka, désaturated ary mavo
+	Copy	Adika
+	Copy Paste Includes Sequence Markers	Ny Copy Mametaka dia misy marika filaharana
+	Copy and Create Proxies	Adikao ary Mamorona proxy
+	Core Width	Sakan'ny fototra
+	Corner	Zoro
+	Corner Pin	Pin zoro
+	Correction	Fanitsiana
+	Could not check for updates:\n{error}	Tsy afaka nanamarina ny fanavaozana:\n{error}
+	Couldn't open your web browser	Tsy afaka nanokatra ny mpitety tranonkalanao
+	Count	Isany
+	Counter-clockwise	Mifanohitra amin'ny famantaranandro
+	Crawl Left	Crawl ankavia
+	Create 4-point polygon mask	Mamorona saron-tava polygon-point 4
+	Create Captions from Transcript…	Mamorona lohateny avy amin'ny Transcript…
+	Create Folder For Imported Projects	Mamorona lahatahiry ho an'ny tetikasa nafarana
+	Create Multi-Camera Source Sequence	Mamorona andiana loharanon-kamera marobe
+	Create Multi-Camera Source Sequence…	Mamorona andiana loharanon-kamera marobe…
+	Create Proxies	Mamorona proxy
+	Create Proxies…	Mamorona proxy…
+	Create Search Bin	Mamorona Search Bin
+	Create Sidecar File	Mamorona rakitra Sidecar
+	Create a bin of subclips from each detected cut point	Mamorona daba misy subclip avy amin'ny teboka tapaka hita
+	Create a caption track or import a caption file.	Mamoròna làlam-pitenenana na manafatra rakitra misy soratra.
+	Create a clip marker at each detected cut point	Mamorona marika clip isaky ny teboka tapaka hita
+	Create captions	Mamorona lohateny
+	Create ellipse mask	Mamorona saron-tava ellipse
+	Create folder for imported projects	Mamorona lahatahiry ho an'ny tetikasa nafarana
+	Create new caption track	Mamorona raki-peo vaovao
+	Create new graphic	Mamorona sary vaovao
+	Creating {n} proxy file(s)…	Mamorona rakitra proxy {n}…
+	Creator	Mpamorona
+	Crop	voly
+	Crop Less <-> Smooth More	Vola kely <-> Malambo kokoa
+	Cross Dissolve (Legacy)	Cross Dissolve (Lova)
+	Cross Zoom (Legacy)	Cross Zoom (Lova)
+	Crystals	kristaly
+	Current Time	Ora ankehitriny
+	Current duration {seconds} s	Ny halavan'ny fotoana izao {seconds} s
+	Currently: {loc} — {files} file(s), {size}	Amin'izao fotoana izao: {loc} — {files} (s), {size}
+	Custom	Araka ny safidy
+	Custom Color	Loko manokana
+	Custom Color…	Loko manokana…
+	Cut	Tapahina
+	Cut to Camera 1	Tapaho ny fakantsary 1
+	Cut to Camera 2	Tapaho ny fakantsary 2
+	Cut to Camera 3	Tapaho ny fakantsary 3
+	Cut to Camera 4	Tapaho ny fakantsary 4
+	Cut to Camera 5	Tapaho ny fakantsary 5
+	Cut to Camera 6	Tapaho ny fakantsary 6
+	Cut to Camera 7	Tapaho ny fakantsary 7
+	Cut to Camera 8	Tapaho ny fakantsary 8
+	Cut to Camera 9	Tapaho ny fakantsary 9
+	Cutoff	fanapahana
+	Cyan-teal shadows and warm highlights with a little more contrast	Aloka cyan-teal sy misongadina mafana miaraka amin'ny fifanoherana kely kokoa
+	Cycle (in Revolutions)	Cycle (amin'ny revolisiona)
+	Dark	Maizina
+	Dark Theme	Lohahevitra maizina
+	Darken	maizina
+	Darkens outside a feathered oval mask	Maizina ivelan'ny saron-tava oval volom-borona
+	Darker Color	Loko maizina kokoa
+	Darkest	Maizina indrindra
+	Date Created	Daty namoronana
+	Date Modified	Daty novaina
+	Day for night: darker, cooler and less saturated	Andro ho an'ny alina: maizina kokoa, mangatsiatsiaka ary tsy dia be loatra
+	Decay	Fahasimbana
+	Decay Time (RT60)	Fotoana simba (RT60)
+	Decoded frames held for the monitors and thumbnails: {used} of {budget}.	Frame decode natao ho an'ny mpanara-maso sy ny thumbnails: {used} an'ny {budget}.
+	Decoders	Decoder
+	Decrease Audio Tracks Height	Ampidino ny Haavo Tracks Audio
+	Decrease Clip Volume	Ampidino ny Volume Clip
+	Decrease Clip Volume Many	Ampidino ny Volume Maro
+	Decrease Font Size by Five Units	Ahena dimy ny haben'ny endritsoratra
+	Decrease Font Size by One Unit	Ahena ny haben'ny endritsoratra amin'ny singa iray
+	Decrease Leading by Five Units	Ahena ny fitarihana dimy
+	Decrease Leading by One Unit	Ahena ny fitarihana amin'ny tarika iray
+	Decrease Video Tracks Height	Ampidino ny haavon'ny horonan-tsary
+	Default	Safidy raikitra
+	Default Emoji font	endritsoratra Emoji Default
+	Default Input	Input Default
+	Default Output	Output Default
+	Default clip size:	Haben'ny clip mahazatra:
+	Default closed caption font	endritsoratra mihidy default
+	Default language	Fiteny default
+	Default location	Toerana default
+	Default paragraph direction	Lalana andalana default
+	Default subtitle and text font	Subtitle sy endri-tsoratra default
+	Delay	Fanemorana
+	Delay 1	Fahatarana 1
+	Delay 2	Fahatarana 2
+	Delay 3	Fahatarana 3
+	Delay 4	Fahatarana 4
+	Delay and Echo	Fahatarana sy Echo
+	Delete	Fafana
+	Delete Arrangement	Fafao ny fandaharana
+	Delete Audio Tracks	Fafao ny Track Audio
+	Delete Caption Track	Famafana Caption Track
+	Delete Caption Tracks	Fafao ny hira an-tsoratra
+	Delete Captions	Fafao ny Captions
+	Delete Empty Caption Tracks	Fafao ny hira misy soratra
+	Delete Graphic Layer	Fafao ny sosona sary
+	Delete Guide Template	Fafao ny Template Guide
+	Delete Layer	Fafao Layer
+	Delete Marker	Fafao ny Marker
+	Delete Markers	Fafao ny marika
+	Delete Mask	Fafao ny saron-tava
+	Delete Media Cache Files	Fafao ny rakitra Media Cache
+	Delete Preset	Fafao ny Preset
+	Delete Redoable Actions	Fafao ny hetsika azo averina
+	Delete Render Files	Fafao ny Render Files
+	Delete Render Files In to Out	Fafao ny rakitra Render In to Out
+	Delete Search Bin	Fafao ny Search Bin
+	Delete Track	Fafao ny Track
+	Delete Tracks	Fafao ny Tracks
+	Delete Tracks…	Fafao ny hira…
+	Delete Transcript	Fafao ny Transcript
+	Delete Video Tracks	Famafana Video Tracks
+	Delete files older than	Fafao ny rakitra tranainy kokoa noho ny
+	Delete oldest files when the cache exceeds	Fafao ny rakitra tranainy indrindra rehefa mihoatra ny cache
+	Delete selected captions	Fafao ny lohateny voafantina
+	Delete selected markers	Fafao ny marika voafantina
+	Delete the dimmed actions after the current state? They cannot be redone.	Fafao ny hetsika manjavozavo aorian'ny toe-javatra ankehitriny? Tsy azo averina izy ireo.
+	Delete this preset	Fafao ity preset ity
+	Deleted preset “{active}”	Voafafa preset "{active}"
+	Deleted {n} file(s), {size}.	Voafafa ny rakitra {n}, {size}.
+	Delete…	Fafana…
+	Demo Footage	Sarimihetsika Demo
+	Demo Project	Tetikasa Demo
+	Demo footage	Sarimihetsika demo
+	Demo project	Tetikasa Demo
+	Demosaic:	Demosaika:
+	Depth	Lalina
+	Descending	Midina
+	Description	Famaritana
+	Description:	Famaritana:
+	Deselect All	Azafantina Rehetra
+	Deselect All Project Items	Azafantina ny singa rehetra amin'ny tetikasa
+	Destination	Toerana
+	Destination Path	Lalana ahatongavana
+	Destination:	Toerana haleha:
+	Destinations	Toerana
+	Detach Proxies	Esory ny proxy
+	Detail Level	Ambaratonga antsipirihany
+	Detailed Analysis	Fanadihadiana amin'ny antsipiriany
+	Details: {path}	Ampahany: {path}
+	Device Class	Kilasy fitaovana
+	Diamond	diamondra
+	Difference	Fahasamihafana
+	Dip to Black	Atsoboka amin'ny Black
+	Dip to Black (Legacy)	Dip to Black (Lova)
+	Dip to Color	Atsoboka amin'ny loko
+	Dip to White	Atsoboka amin'ny White
+	Dip to White (Legacy)	Dip to White (Lova)
+	DirectX 12 only	DirectX 12 ihany
+	Directional Blur (Legacy)	Directional Blur (Lova)
+	Disable video output when in the background	Atsaharo ny famoahana horonantsary rehefa ao ambadika
+	Disabled clips	Clips kilemaina
+	Discard	Aza tehirizina
+	Discard Unsaved Changes	Ario ny fanovana tsy voatahiry
+	Discard take	Ario ny fandraisana
+	Disk space: original {original} · resulting {result} ({n} files)	Espace kapila: {original} tany am-boalohany · {result} (rakitra {n})
+	Disk space: —	Espace kapila: -
+	Disperse	Manaparitaka
+	Displacement	Famindrana
+	Display Color Settings	Asehoy ny loko
+	Display Format:	endrika fampisehoana:
+	Display Mode	Fomba fampisehoana
+	Display name	Anarana aseho
+	Display out of sync indicators for unlinked clips	Asehoy ny tondro tsy misy sync ho an'ny clip tsy mifamatotra
+	Dissolve	levona
+	Dissolve Blocks	Ravao Blocks
+	Distort	Manimba
+	Distortion	Fanolanana
+	Distortion Complexity	Ny fahasarotan'ny distortion
+	Distortion Rate	Ny tahan'ny fanodinkodinana
+	Distortion Type	Karazana fanodinkodinana
+	Distribute	Zarazarao
+	Distribute Horizontally	Zarazarao marindrano
+	Distribute Space Horizontally	Zarao mitsivalana ny habaka
+	Distribute Space Vertically	Zarao mitsangana mitsangana
+	Distribute Vertically	Zarao mitsangana
+	Divide	Zaraina
+	Do not delete cache files automatically	Aza fafana ho azy ny rakitra cache
+	Does Not Contain	Tsy ahitana
+	Don't Save	Aza tehirizina
+	Don't label speakers	Aza asiana marika ny mpandahateny
+	Done	vita
+	Double-click	Tsindrio indroa
+	Double-click a sequence in the Project panel to open it here.	Kitiho indroa ny filaharana ao amin'ny tontonana Tetikasa hanokafana azy eto.
+	Download Speech Model	Download Modely kabary
+	Draft decoding at reduced playback resolution (H.264: faster, some frames less filtered)	Drafitra decode amin'ny famahana famerenam-peo mihena (H.264: haingana kokoa, ny sary sasany tsy voasivana)
+	Drag a clip to slide it between its neighbours.	Sintonina ny clip iray mba hivezivezy eo anelanelan'ny mpifanolo-bodirindrina aminy.
+	Drag a clip to slip its source in/out without moving it.	Tariho ny clip mba hampidirana/hivoaka ny loharano nefa tsy manetsika azy.
+	Drag an edge to change the clip's speed so it fills the new duration.	Tariho ny sisiny hanovana ny hafainganan'ilay clip mba hamenoana ny faharetana vaovao.
+	Drag an edit point to ripple trim; later clips move to keep the gap closed.	Tariho teboka fanitsiana iray mba hametahana ripple; ny clips taty aoriana dia mihetsika mba hitazonana ny banga.
+	Drag an edit point to roll it: the out of one clip and the in of the next move together.	Tariho teboka fanitsiana iray hanodinana azy: ny fivoahana amin'ny clip iray sy ny fidirana amin'ny hetsika manaraka miaraka.
+	Drag inward to round the corners	Tariho ao anatiny mba hanodidina ny zorony
+	Drag the edge of a music clip to remix it to the new duration at musically matching beats.	Tariho ny sisin'ny clip iray mba hampifangaro azy amin'ny faharetana vaovao amin'ny gadona mifanentana amin'ny mozika.
+	Drag to scroll the timeline.	Tariho hanodina ny tsipika ara-potoana.
+	Drag: move · Alt-click: smooth/corner · Cmd-click: delete	Tarika: mihetsika · Alt-click: malama/zoro · Cmd-click: mamafa
+	Drag: move · Alt-click: smooth/corner · Ctrl-click: delete	Tarika: mifindra · Alt-click: smooth/corner · Ctrl-click: mamafa
+	Drive	mitondra fiara
+	Drop media here to create sequence.	Alefaso eto ny haino aman-jery mba hamoronana filaharana.
+	Dry	maina
+	Dry Out	Maina
+	Dry Up a Roomy Voice	Hamaina Feo malalaka
+	Duck against:	gana manohitra:
+	Duplicate	Ataovy dika mitovy
+	Duration	Faharetana
+	Duration (frames):	Faharetana (sary):
+	Duration:	Faharetana:
+	Duration: {tc}	Faharetana: {tc}
+	Dutch	holandey
+	Early Reflections	Fandinihana aloha
+	Earthquake	Horohorontany
+	Ease In and Out	Mora miditra sy mivoaka
+	Easing	Manamaivana
+	Echo Time (seconds)	Ora Akon (segondra)
+	Edge Color	Loko sisiny
+	Edge Feather	Feather sisiny
+	Edge Sharpness	Sharpness sisiny
+	Edge Softness	Fahalemilemy sisiny
+	Edge Thickness	Ny hatevin'ny sisiny
+	Edge Thin	Sisiny manify
+	Edge Threshold	Sisiny tokonam-baravarana
+	Edge Type	Karazana sisiny
+	Edge Width	Sakan'ny sisiny
+	Edit	Ahitsy
+	Edit Cameras	Ahitsio Cameras
+	Edit Cameras…	Ahitsio fakan-tsary…
+	Edit Caption Text	Hanova ny lahatsoratra an-tsoratra
+	Edit Columns	Ahitsio Tsanganana
+	Edit Columns…	Ahitsio Tsanganana…
+	Edit Custom Color	Ahitsio Loko manokana
+	Edit Marker	Ahitsio Marker
+	Edit Markers	Ahitsio Fanamarika
+	Edit Marker…	Ahitsio Marker…
+	Edit Narration	Ahitsio Fitantarana
+	Edit Offline File	Ahitsio fisie an-tserasera
+	Edit Offline…	Ahitsio an-tserasera…
+	Edit Original	Ahitsio Original
+	Edit Project Notes	Ahitsio Tetikasa Notes
+	Edit Subclip	Ahitsio Subclip
+	Edit Subclip…	Ahitsio Subclip…
+	Edit Workspaces	Ahitsio Workspaces
+	Edit Workspaces…	Ahitsio Efitrano fiasana…
+	Edit color	Ahitsio loko
+	Editable properties:	Toetra azo ovaina:
+	Editing	Fanitsiana
+	Editing Mode:	Fomba fanovana:
+	Editing or removing a swatch leaves assigned colors unchanged.	Ny fanitsiana na fanesorana ny swatch dia mamela loko nomena tsy miova.
+	Edit…	Ahitsy…
+	Effect Controls	Fifehezana vokatry
+	Effect presets	Effet preset
+	Effects	Vokatra hita maso
+	Embed	Ampidiro
+	Empty tracks	Lalana foana
+	Enable External Video Output	Alefaso ny Output Video ivelany
+	Enable HSL Secondary	Alefaso ny HSL Secondary
+	Enable ProRes hardware accelerated encoding, if available	Alefaso ny fanaingoana fanamafisam-peo ProRes hardware, raha misy
+	Enable Remix	Alefaso ny Remix
+	Enable clip and XMP metadata linking	Ampidiro ny fampifandraisana metadata clip sy XMP
+	Enable developer mode	Alefaso ny mode developer
+	Enable hardware accelerated decoding (requires restart)	Alefaso ny famafana ny fandrafetana fitaovana (mila averina)
+	Enable hardware two-pass / multipass rate control	Alefaso ny fanaraha-maso ny tahan'ny roa-pass / multipass hardware
+	Enable language auto-detection	Alefaso ny fikarohana mandeha ho azy ny fiteny
+	Enable lookahead frame analysis	Alefaso ny famakafakana ny frame lookahead
+	Enable proxies	Alefaso ny proxy
+	Enable spatial adaptive quantization	Alefaso ny quantization adaptive spatial
+	Enable track for recording	Alefaso ny track ho firaketana
+	Encoding {n}%	Fanodinana {n}%
+	End Color	Loko farany
+	End Credits – Roll	Famaranana Credits - Roll
+	End Off Screen	Faran'ny efijery
+	End Point	Teboka farany
+	End at Cut	Mifarana amin'ny Cut
+	End of Ramp	Faran'ny Ramp
+	End:	Famaranana:
+	End: {tc}	Famaranana: {tc}
+	Ends With	mifarana amin'ny
+	Enhance Speech	Hatsarao ny kabary
+	Enter a positive duration within the supported speed range.	Ampidiro maharitra maharitra ao anatin'ny hafainganam-pandeha tohanana.
+	Enter a valid HH:MM:SS:FF timecode	Ampidiro HH:MM:SS:FF mety
+	Enter a valid HTTP or HTTPS URL without credentials	Ampidiro HTTP manan-kery na HTTPS URL tsy misy fahazoan-dàlana
+	Enter six hex digits, for example FF80C0.	Ampidiro isa enina hex, ohatra FF80C0.
+	Entire Source	Loharano manontolo
+	Enumerate Cameras	Tanisao fakan-tsary
+	Errors Only	Errors ihany
+	Essential Sound	Feo tena ilaina
+	Estimated file size: {size}	Haben'ny rakitra tombanana: {size}
+	Events	Hetsika
+	Every frame a keyframe (edit-friendly, larger files)	Ny frame tsirairay dia misy keyframe (rakitra azo ovaina, lehibe kokoa)
+	Evolution	Evolisiona
+	Exact name matches only	Anarana marina ihany no mifanandrify
+	Exciter Amount	Vola mampientanentana
+	Exciter Mode	Fomba fientanentanana
+	Exclude Unused Clips	Esory ny Clip tsy ampiasaina
+	Exclusion	Fanilihana
+	Existing XMP files written by other applications are left unchanged.	Ny rakitra XMP efa misy nosoratan'ny fampiharana hafa dia tsy ovaina.
+	Exit Trim Mode	Mialà amin'ny Trim Mode
+	Expand All Tracks	Hanitatra ny Tracks rehetra
+	Exponential Fade	Fade exponential
+	Export	Aondràna
+	Export As Motion Graphics Template	Export as Motion Graphics Template
+	Export As Motion Graphics Template…	Manondrana ho maodely sary mihetsika…
+	Export Frame (Shift+E)	Frame fanondranana (Shift+E)
+	Export Frame: use Export mode (M6)	Export Frame: mampiasa fomba fanondranana (M6)
+	Export Markers as CSV…	Manondrana marika ho CSV…
+	Export Preset…	Export preset…
+	Export formats	Fomba fanondranana
+	Export presets	Export preset
+	Export the labels to a preset file…	Manondrana ireo etikety amina rakitra efa nomanina…
+	Export: no file chosen (agents: export.presets.export {path, names})	Fanondranana: tsy misy rakitra voafidy (agent: export.presets.export {path, names})
+	Export: no file chosen (agents: shortcuts.export {path})	Fanondranana: tsy misy rakitra voafidy (agent: shortcuts.export {path})
+	Exported graphics template to {path}	Môdely sary aondrana mankany {path}
+	Exported to {path}	Ireo singa mifandraika amin'ny {path}
+	Exported {path}	Naondrana {path}
+	Exported {path} as {format}, from its file extension	{path} naondrana ho {format}, avy amin'ny fanitarana ny rakitra
+	Exporting	Manondrana
+	Exporting {path}	Fanondranana {path}
+	Export…	Aondràna…
+	Extend Next Edit To Playhead	Hanitatra ny fanitsiana manaraka amin'ny Playhead
+	Extend Previous Edit To Playhead	Ampitomboy ny fanovana teo aloha mankany amin'ny Playhead
+	Extend Selected Edit to Playhead	Ampitomboy amin'ny Playhead ny fanitsiana voafantina
+	Extend Selection Down	Hanitatra ny safidy Midina
+	Extend Selection Left	Hanitatra ny fifantenana ankavia
+	Extend Selection Right	Hanitatra ny Safidy havanana
+	Extend Selection Up	Hanitatra ny Selection Up
+	Extended Dynamic Range Monitoring	Fanaraha-maso isan-karazany miitatra
+	Extract	Extrait
+	Extract (')	Extrait (')
+	Extract selected text	Esory ny lahatsoratra voafantina
+	Eyedropper (pick a color from the Program monitor)	Eyedropper (misafidiana loko iray amin'ny monitor Program)
+	Eyedropper: no picture to sample	Eyedropper: tsy misy sary azo santionany
+	Eyedropper: the clip's effects changed; arm it again	Eyedropper: niova ny vokatry ny clip; sandry azy indray
+	FLAC (lossless)	FLAC (tsy very)
+	FLAC stores whole-number samples only	Ny FLAC dia mitahiry santionany isa manontolo ihany
+	FLAC, stereo 48 kHz 24-bit, lossless	FLAC, stereo 48 kHz 24-bit, tsy misy fatiantoka
+	Face Detection (protect skin tones)	Face Detection (miaro ny lokon'ny hoditra)
+	Fades	Manjavona
+	Failed: {e}	Tsy nahomby: {e}
+	Far Away	Lavitra
+	Fast	Haingana
+	Fast (bilinear)	Haingana (bilinear)
+	Faster Motion	Hetsika haingana kokoa
+	Favorites only	Tiana ihany
+	Feather	volom-borona
+	Feedback 1	Vidiny 1
+	Feedback 2	Vidiny 2
+	Feedback 3	Vidiny 3
+	Feedback 4	Vidiny 4
+	Female	Vehivavy
+	Fewer · More	Vitsy · More
+	Field Options	Safidy saha
+	Field Options…	Safidy saha…
+	Field Order	Fibaikoana an-tsaha
+	Fields:	saha:
+	File	Rakitra
+	File Format	File format
+	File Name	Anaran-drakitra
+	File Name & Location	Anaran'ny rakitra & toerana
+	File Name:	Anaran-drakitra:
+	File Path	Lalan’ny rakitra
+	File Size	Haben'ny rakitra
+	File Types Displayed	Karazana rakitra aseho
+	File…	Rakitra…
+	Fill	Fenoy
+	Fill Background	Fenoy Background
+	Fill Color	Lokon’ny famenoana
+	Fill Left with Right	Fenoy havanana ny ankavia
+	Fill Right with Left	Fenoy havanana amin'ny ankavia
+	Fill Type	Karazana famenoana
+	Fill frame	Fenoy ny frame
+	Fill the slots above first	Fenoy aloha ireo slot etsy ambony
+	Film Dissolve (Legacy)	Film Dissolve (Lova)
+	Film Roll	Horonan-tsary
+	FilmCraft Graphics Template	Modely sary FilmCraft
+	FilmCraft Help…	FilmCraft Fanampiana…
+	FilmCraft Project	Tetikasa FilmCraft
+	FilmCraft Updates	Vaovao mifandraika amin'ny FilmCraft
+	FilmCraft always composites in linear light	FilmCraft dia mitambatra foana amin'ny hazavana tsipika
+	FilmCraft hit an error	FilmCraft dia nahitana hadisoana
+	FilmCraft keeps the rest of the RAM free for other applications.	FilmCraft dia mitazona ny ambin'ny RAM ho maimaim-poana ho an'ny fampiharana hafa.
+	FilmCraft on GitHub	FilmCraft amin'ny GitHub
+	FilmCraft on getartcraft.com	FilmCraft amin'ny getartcraft.com
+	FilmCraft quit unexpectedly while “{name}” had unsaved changes.	FilmCraft dia niala tsy nampoizina raha nisy fiovana tsy voatahiry ny "{name}".
+	FilmCraft was closed while “{name}” had unsaved changes.	Nakatona ny FilmCraft raha nisy fiovana tsy voatahiry ny "{name}".
+	FilmCraft {version} is currently the newest version available.	FilmCraft {version} amin'izao fotoana izao ny dikan-
+	Filter	Sivana
+	Filter Frequency	Fanevan'ny sivana
+	Filter Resonance	Sivana Resonance
+	Filter and EQ	Sivana sy EQ
+	Final Delay	Fahatarana farany
+	Find	Tadiavina
+	Find Next	Tadiavina ny manaraka
+	Find in:	Tadiavo ao amin'ny:
+	Find:	Tadiavina:
+	Find…	Tadiavina…
+	First commit	Fanoloran-tena voalohany
+	Fit to frame	Mifanaraka amin'ny frame
+	Flare Brightness	Famirapiratana mirehitra
+	Flare Color	Loko mirehitra
+	Flatten	fisaka
+	Flip Motion	Atsimbadiho ny hetsika
+	Flip Over	Atsimbadiho
+	Float	mitsingevana
+	Focus	Mifantoka
+	Focus Size	Haben'ny fifantohana
+	Folder	Lahatahiry
+	Font	Endri-tsoratra
+	Font Size	Haben’ny soratra
+	Font Style	Fomba endri-tsoratra
+	Font family	Fianakaviana font
+	Fonts used in the project:	Ireo endri-tsoratra ampiasaina amin'ny tetikasa:
+	For color management parameters, go to the Settings tab in the Color Grading panel.	Ho an'ny masontsivana fitantanana loko, mandehana any amin'ny tabilao Settings ao amin'ny tontonana Color Grading.
+	Forest	Ala
+	Format	Endrika
+	Format and size	Ny endrika sy ny habeny
+	Four Scopes (RGB, 8 bit)	Faritra efatra (RGB, 8 bit)
+	Four Scopes (YUV, float, no clamp)	Faritra efatra (YUV, mitsingevana, tsy misy clamp)
+	Fractal Influence	Fractal influence
+	Fractal Type	Karazana fractal
+	Frame	Sary iray
+	Frame Blending	Fampifangaroana Frame
+	Frame Color	Loko ny Frame
+	Frame Count	Isan'ny Frame
+	Frame Hold Options…	Safidy fitazonana Frame…
+	Frame Rate:	Ny tahan'ny Frame:
+	Frame Size	Haben'ny Frame
+	Frame Size / Rate	Haben'ny frame / tahan'ny
+	Frame Size:	Haben'ny Frame:
+	Frame Width	Sakan'ny Frame
+	Frame cache for monitors and thumbnails	Frame cache ho an'ny mpanara-maso sy ny thumbnails
+	Frames per Still:	Frames isaky ny Still:
+	Freeform View Options…	Safidy fijery malalaka…
+	French	Frantsay
+	From	Avy amin'ny
+	From Bin	Avy amin'ny Bin
+	From East	Avy any atsinanana
+	From North	Avy any avaratra
+	From Source Monitor	Avy amin'ny Source Monitor
+	From Source Monitor, Match Frame	Avy amin'ny Source Monitor, Match Frame
+	From South	Avy any atsimo
+	From West	Avy any Andrefana
+	From file…	Avy amin'ny rakitra…
+	From preset file:	Avy amin'ny rakitra preset:
+	From the Left	Avy amin'ny ankavia
+	From the Right	Avy amin'ny ankavanana
+	Full	Feno
+	Full screen	Efijery feno
+	GPU acceleration is unavailable; preview renders on the CPU	Tsy misy ny fanafainganana ny GPU; preview dia miseho amin'ny CPU
+	Gain	tombony
+	Gamma Correction	Fanitsiana Gamma
+	Gamut Warning	Fampitandremana Gamut
+	Gamut Warning Color	Loko fampitandremana Gamut
+	Gaussian Blur (Legacy)	Gaussian Blur (Lova)
+	Gaussian Blur from 0 to 60 over the last second	Gaussian Blur avy amin'ny 0 mankany 60 tao anatin'ny segondra farany
+	Gaussian Blur from 60 to 0 over the first second	Gaussian Blur manomboka amin'ny 60 mankany 0 mandritra ny segondra voalohany
+	General	Ankapobeny
+	General…	Ankapobeny…
+	Generate	Foronina
+	Generate Audio Waveform	Mamorona onjam-peo Audio
+	Generate Ducking Keyframes	Mamorona Docking Keyframes
+	Generate Keyframes	Mamorona Keyframes
+	Generate Timecode	Mamorona Timecode
+	Generate waveforms and conform audio using multithreading	Mamorona onjam-peo ary ampifanaraho amin'ny fampiasana multithreading
+	Generate waveforms automatically during import	Mamorona onjam-peo ho azy mandritra ny fanafarana
+	Generating waveform…	Mamorona onjam-peo…
+	German	Alemana
+	Get Media File Properties for	Mahazoa Media File Properties for
+	Get Project Notes	Mahazoa naoty tetikasa
+	Ghosts	Matoatoa
+	Glow Brightness	Famirapiratana mamirapiratra
+	Glow Color	Loko mamiratra
+	Glow Only	Glow Ihany
+	Glow Width	Mamirapiratra Width
+	Go Back	Miverena
+	Go Forward	Mandrosoa
+	Go to Gap	Mandehana any Gap
+	Go to In	Mandehana any amin'ny In
+	Go to In (Shift+I)	Mandehana any (Shift+I)
+	Go to In Point	Mandehana any amin'ny In Point
+	Go to Next Caption Segment	Mandehana any amin'ny fizarana Caption manaraka
+	Go to Next Edit Point	Mandehana any amin'ny Next Edit Point
+	Go to Next Edit Point on Any Track	Mandehana any amin'ny Next Edit Point amin'ny lalana rehetra
+	Go to Next Marker	Mandehana any amin'ny Next Marker
+	Go to Out	Mandehana any Out
+	Go to Out (Shift+O)	Mandehana mivoaka (Shift+O)
+	Go to Out Point	Mandehana any amin'ny Out Point
+	Go to Previous Caption Segment	Mandehana any amin'ny fizarana lohateny teo aloha
+	Go to Previous Edit Point	Mankanesa any amin'ny teboka fanovana teo aloha
+	Go to Previous Edit Point on Any Track	Mandehana any amin'ny teboka fanovana teo aloha amin'ny lalana rehetra
+	Go to Previous Marker	Mandehana any amin'ny Previous Marker
+	Go to Selected Clip End	Mandehana any amin'ny Faran'ny Clip voafantina
+	Go to Selected Clip Start	Mandehana any amin'ny Selected Clip Start
+	Go to Sequence End	Mandehana any amin'ny Sequence End
+	Go to Sequence Start	Mandehana any amin'ny Sequence Start
+	Go to Split	Mandehana any amin'ny Split
+	Go to next keyframe	Mandehana any amin'ny keyframe manaraka
+	Go to previous keyframe	Mandehana any amin'ny keyframe teo aloha
+	Golden Dusk	Taona Volamena
+	Golden Hour	Ora volamena
+	Good	Tsara
+	Grab bag	Raiso ny kitapo
+	Gradient	gradient
+	Gradient Angle	Angle gradient
+	Gradient End	Faran'ny gradient
+	Gradient Layer	Layer gradient
+	Gradient Placement	Fametrahana gradient
+	Gradient Shape	Endriky ny gradient
+	Gradient Start	Fanombohana gradient
+	Gradient Wipe	Famafana gradient
+	Gradient Wipe (Legacy)	Famafana gradient (lova)
+	Grain Size	Haben'ny voamaina
+	Graphic Equalizer (10 Bands)	Equalizer sary (10 Bands)
+	Graphic Equalizer (20 Bands)	Equalizer sary (20 Bands)
+	Graphic Equalizer (30 Bands)	Equalizer sary (30 Bands)
+	Graphics	Saripika
+	Graphics problem: switched to software compositing	Olana amin'ny sary: nivadika ho famoronana rindrambaiko
+	Graphics text search arrives with M10.1–M10.2	Tonga miaraka amin'ny M10.1–M10.2 ny fikarohana lahatsoratra amin'ny sary
+	Graphics…	Saripika…
+	Green	Maitso
+	Green-Blue	Maitso-manga
+	Green-Green	Maitso-maitso
+	Green-Red	Maitso-Mena
+	Grid spacing:	Ny elanelan'ny Grid:
+	Group	Vondrona
+	Growing Files	Mitombo ny rakitra
+	Guide Templates	Torolàlana Templates
+	Guides	Mpitarika
+	H.264 1920×1080 for video sharing sites, VBR 1 pass, 16 Mbps	H.264 1920×1080 ho an'ny tranonkala fifampizaràna horonan-tsary, VBR 1 pass, 16 Mbps
+	H.264 1920×1080, VBR 1 pass, 20 Mbps target, AAC 320 kbps	H.264 1920×1080, VBR 1 pass, 20 Mbps tanjona, AAC 320 kbps
+	H.264 3840×2160 for video sharing sites, VBR 1 pass, 45 Mbps	H.264 3840×2160 ho an'ny tranonkala fifampizaràna horonan-tsary, VBR 1 pass, 45 Mbps
+	H.264 3840×2160, VBR 1 pass, 60 Mbps target, AAC 320 kbps	H.264 3840×2160, VBR 1 pass, 60 Mbps tanjona, AAC 320 kbps
+	H.264 9:16 portrait for short-form social video, scaled to fill, 12 Mbps	H.264 9:16 sary ho an'ny horonan-tsary sosialy fohy, mivelatra ho feno, 12 Mbps
+	H.264 High 10 (10-bit 4:2:0) at the sequence's size, constant quality CRF 16, AAC 320 kbps; a 10-bit master	H.264 Avo 10 (10-bit 4:2:0) amin'ny haben'ny filaharana, kalitao tsy tapaka CRF 16, AAC 320 kbps; Ampahany 10-bit master
+	H.264 High 10 Intra (10-bit 4:2:0, every frame a keyframe), CRF 12, AAC 320 kbps; an edit-friendly intermediate	H.264 Avo 10 Intra (10-bit 4:2:0, ny frame tsirairay dia keyframe), CRF 12, AAC 320 kbps; mpanelanelana mahay manova
+	H.264 High 10 Master	H.264 Avo 10 Master
+	H.264 at the sequence's frame size and rate; 0.05 bits per pixel	H.264 arakaraka ny habetsahany takiana, ny fahazoana sy ny toerana fivarotana. 0.05 isaky ny piksel
+	H.264 at the sequence's frame size and rate; 0.1 bits per pixel	H.264 arakaraka ny habetsahany takiana, ny fahazoana sy ny toerana fivarotana. 0.1 isaky ny piksel
+	H.264 at the sequence's frame size and rate; bitrate adapts to the frame size (0.2 bits per pixel)	H.264 arakaraka ny habetsahany takiana, ny fahazoana sy ny toerana fivarotana. bitrate mifanaraka amin'ny haben'ny sary (0.2 bit isaky ny piksel)
+	H.265 (HEVC) needs a hardware encoder (NVENC on NVIDIA GPUs, VideoToolbox on macOS); none was found on this machine, and FilmCraft has no software H.265 encoder yet. Choose H.264 or ProRes instead.	H.265 (HEVC) dia mila encoder hardware (NVENC amin'ny NVIDIA GPUs, VideoToolbox amin'ny macOS); tsy nisy hita tao amin'ity milina ity, ary FilmCraft dia tsy manana rindrambaiko H.265 encoder. Safidio ny H.264 na ProRes.
+	Hand Tool	Fitaovana tanana
+	Handle Frames:	Tantana Frames:
+	Hard	Sarotra
+	Hard Light	Hazavana mafy
+	Hard Sun	Masoandro mafy
+	Hardware (AV1 has no software encoder)	Hardware (AV1 tsy manana encoder rindrambaiko)
+	Hardware (H.265 has no software encoder)	Hardware (H.265 tsy manana encoder rindrambaiko)
+	Hardware decoding	Decoding fitaovana
+	Head	Loha
+	Head Size	Haben-doha
+	Head and Tail	Loha sy rambo
+	Heading	Lohateny
+	Heart	Fo
+	Height	Haavo
+	Height:	Haavo:
+	Help	Fanampiana
+	Hex color	loko hex
+	Hide All Caption Tracks	Afeno ny dian-dahatsoratra rehetra
+	Hide Back Face	Afeno ny Tava Lamosina
+	Hide FilmCraft	Afeno ny FilmCraft
+	Hide Others	Afeno ny hafa
+	High	Avo
+	High (gradient-corrected)	Avo (nahitsy)
+	High 10	Avo 10
+	High Quality 1080p HD	HD 1080p kalitao avo lenta
+	High Quality 2160p 4K	2160p 4K kalitao avo lenta
+	High Quality Playback	Playback kalitao avo lenta
+	High Shelf	Talantalana avo
+	High Shelf Gain	Fitomboana ambony talantalana
+	High Tone	Tone avo
+	High contrast with held highlights and deep shadows	Mifanohitra avo miaraka amin'ireo misongadina voatana sy aloka lalina
+	Highlight	Asongadino
+	Highlight Blue Balance	Asongadino ny Blue Balance
+	Highlight Brightness	Asongadino ny Famirapiratana
+	Highlight Color	Asongadino ny loko
+	Highlight Green Balance	Asongadino ny Green Balance
+	Highlight Red Balance	Asongadino ny Red Balance
+	Highlight Rolloff	Asongadino ny Rolloff
+	Highlight Threshold	Asongadino ny tokonam-baravarana
+	Highlight Tint	Asongadino ny Tint
+	Highlights	Misongadina
+	Highlights Lightness	Manasongadina ny Fahazavana
+	Highlights: clipped (highlight recovery is not available yet)	Zava-nisongadina: voatetika (mbola tsy misy ny fanarenana ny fanasongadinana)
+	Hindi digits	Hindi isa
+	Histogram	Histograma
+	History	Tantara
+	Hold	Tazony
+	Hold Filters	Tazony ny sivana
+	Hold On	Mihazona
+	Home	Fandraisana
+	Horizontal	Marindrano
+	Horizontal 16:9	16 marindrano: 9
+	Horizontal Alignment	Alignment marindrano
+	Horizontal Blocks	Blocks mitsivalana
+	Horizontal Decentering	Fandevenana mitsivalana
+	Horizontal Displacement	Fifindrana mitsivalana
+	Horizontal Flip	Atsimbadiho marindrano
+	Horizontal Margin	Margin marindrano
+	Horizontal and Vertical	Marindrano sy mitsangana
+	Hue Range	Kiran'ny Hue
+	Hue Tolerance	Fandeferana Hue
+	I/O Buffer Size	Haben'ny buffer I/O
+	Icon	Kisary
+	Ignore Alpha	Aza miraharaha Alfa
+	Ignore Audio	Aza miraharaha Audio
+	Ignore Hours	Aza miraharaha Ora
+	Ignore Options	Aza miraharaha Options
+	Ignore Video	Aza miraharaha Video
+	Image	Sary
+	Image Control	Fanaraha-maso sary
+	Image Overlay	Sary Overlay
+	Image Sequence	Filaharan'ny sary
+	Immersive Video	Video immersive
+	Import	Ampidirina
+	Import Captions…	Manafatra lohateny…
+	Import From	Manafatra avy amin'ny
+	Import Image Sequence…	Manafatra ny filaharan'ny sary…
+	Import Presets…	Manafatra preset…
+	Import a preset file…	Manafatra rakitra efa voatendry…
+	Import as Image Sequence	Ampidiro ho filaharan'ny sary
+	Import captions file…	Manafatra fisie misy soratra…
+	Import from Media Browser	Manafatra avy amin'ny Media Browser
+	Import numbered stills as image sequences	Manafatra sary mihetsika misy laharana ho filaharan-tsary
+	Import: no file chosen (agents: export.presets.import {path})	Fanafarana: tsy misy rakitra voafidy (agent: export.presets.import {path})
+	Import: no file chosen (agents: shortcuts.import {path})	Fanafarana: tsy misy rakitra voafidy (agent: shortcuts.import {path})
+	Imported {n} preset(s)	{n} preset nafarana
+	Imported {n} preset(s); not imported: {error}	{n} preset (s); tsy nafarana: {error}
+	Imported {n} preset(s); {skipped} skipped	{n} preset (s); {skipped} dia nitsidika
+	Imported {n} preset(s); {skipped} skipped, {warnings} with unsupported parameters	{n} preset (s); {skipped} dia nandingana, {warnings} miaraka amin'ny masontsivana tsy tohanana
+	Imported {n} preset(s); {warnings} with unsupported parameters	{n} preset (s); {warnings} miaraka amin'ny masontsivana tsy voatanisa
+	Imported “{name}”	Nafarana "{name}"
+	Import…	Ampidirina avy any ivelany…
+	In Point	Ao amin'ny Point
+	In Points	Ao amin'ny Points
+	In a Room	Ao amin'ny efitrano iray
+	In the Media Cache	Ao amin'ny Media Cache
+	In the project	Ao amin'ny tetikasa
+	In/Out Duration	Faharetan'ny fidirana/fivoahana
+	In:	Ao amin'ny:
+	In: {name}	Ampahany : {name}
+	Include Alpha Channel	Ampidiro ny Alpha Channel
+	Include Handles:	Ampidiro ny tantana:
+	Include Preview Files	Ampidiro ny rakitra Preview
+	Include Proxies	Ampidiro ny proxy
+	Include captions on import	Asio sora-baventy momba ny fanafarana
+	Incoming	miditra
+	Increase Audio Tracks Height	Ampitomboy ny haavon'ny Track Audio
+	Increase Clip Volume	Ampitomboy ny Volume Clip
+	Increase Clip Volume Many	Ampitomboy ny Volume Maro
+	Increase Font Size by Five Units	Ampitomboy dimy ny haben'ny endritsoratra
+	Increase Font Size by One Unit	Ampitomboy amin'ny singa iray ny haben'ny endritsoratra
+	Increase Leading by Five Units	Ampitomboy ny fitarihana amin'ny tarika dimy
+	Increase Leading by One Unit	Ampitomboy ny fitarihana amin'ny tarika iray
+	Increase Video Tracks Height	Ampitomboy ny haavon'ny horonan-tsary
+	Info	Mombamomba
+	Ingest	Inest
+	Ingest Settings	Fikirana ingest
+	Ingest Settings…	Fikirana amin'ny sakafo…
+	Initial Delay	Fahatarana voalohany
+	Inner	anatiny
+	Inner Radius	Radius anatiny
+	Input LUT	Ampahany LUT
+	Input:	Fampidirana:
+	Insert	Ampidirina
+	Insert (,)	Ampidiro (,)
+	Insert Edit	Ampidiro ny fanitsiana
+	Insert Frame Hold Segment	Ampidiro ny fizarana Frame Hold
+	Insert and overwrite sequences as nests or individual clips	Ampidiro ary soraty ny filaharana ho akany na clip tsirairay
+	Inside	anatiny
+	Inside Color	Loko anatiny
+	Install Motion Graphics Template (.fcgt)	Mametraka môdely sary mihetsika (.fcgt)
+	Install Motion Graphics Template…	Mametraka môdely Motion Graphics…
+	Install…	Apetraho…
+	Intensity	Intensité
+	Interface Language	Fitenin’ny rindrankajy
+	Interior Room Tone	Tone efitra anatiny
+	Internal Black Point	Black Point anatiny
+	Internal White Point	White Point anatiny
+	Interpolation	Fanombanana sanda anelanelany
+	Interpret Footage	Interprete footage
+	Interpret Footage…	Mandika ny sary…
+	Intersect	mifanelanelana
+	Invalid duration: {error}	Faharetana tsy mety: {error}
+	Invert	Mivadika
+	Invert Alpha	Amboary ny Alpha
+	Invert Blur	Amboary ny Blur
+	Invert Fill	Ampidiro ny famenoana
+	Invert Left	Atsipazo ankavia
+	Invert Right	Avadika havanana
+	Inverted	Mivadika
+	Iris Diamond	Diamondra Iris
+	Iris Rotation	Fihodinana Iris
+	Iris Shape	Iris endrika
+	Italian	italiana
+	Japanese	Japoney
+	Join Through Edits	Midira amin'ny alàlan'ny fanovana
+	Join the ArtCraft Discord	Midira ao amin’ny Discord ArtCraft
+	Join the ArtCraft Discord (discord.gg/artcraft)	Midira amin'ny Discord ArtCraft (discord.gg/artcraft)
+	Join the ArtCraft Discord…	Midira ao amin’ny Discord ArtCraft…
+	Join us on Discord	Miaraha aminay amin'ny Discord
+	Justify	Ataovy mitovy sisiny
+	Keep Existing Settings	Tohizo ny Fikirana efa misy
+	Keep a recovery copy of unsaved changes	Tehirizo kopia fanarenana ny fanovana tsy voatahiry
+	Keep:	Tazony:
+	Key Color	Loko lakile
+	Key Frame Distance	Distance Frame Key
+	Keyboard Shortcuts	Hitsin’ny fitendry
+	Keyboard Shortcuts…	Hitsin’ny fitendry…
+	Keyboard: US	Kitendry: US
+	Keyboard: US (macOS)	Kitendry: US (macOS)
+	Korean	Koreana
+	Label Colors	Loko etikety
+	Language	Fiteny
+	Language:	Fiteny:
+	Large Hall	Efitrano lehibe
+	Large Volume Adjustment	Fanitsiana Boky lehibe
+	Large blocks resolving to the picture over the first second	Bongan-javatra lehibe mamaha ny sary mandritra ny segondra voalohany
+	Large centred title, accent rule and subtitle.	Lohateny afovoany lehibe, fitsipika accent ary dikanteny.
+	Larger	Lehibe kokoa
+	Last auto-save {a}	{a} farany auto-save
+	Last auto-save {a} · last recovery copy {j}	{a} farany auto-save · kopia fanarenana farany {j}
+	Last commit	Fanoloran-tena farany
+	Last recovery copy {j}	Kopia fanarenana farany {j}
+	Layer Name	Anarana sosona
+	Layers	Sosona
+	Leading	Mitarika
+	Learning	Fianarana
+	Leave Color	Avelao ny loko
+	Left	Ankavia
+	Left - Left	Ankavia - Ankavia
+	Left - Right	Havia - havanana
+	Left Align Text	Lahatsoratra mirindra havia
+	Left align text	Mampifanitsy ankavia ny lahatsoratra
+	Left channel to device output	Fantsona ankavia mankany amin'ny fivoahan'ny fitaovana
+	Left to Right	Ankavia miankavanana
+	Left to right	Ankavia miankavanana
+	Legacy	Lova
+	Legal Range Squeeze	Fampidirana ara-dalàna
+	Length	Halavany
+	Lens Distortion	Fanolanana Lens
+	Lens Type	Karazana Lens
+	Level 1	Ambaratonga 1
+	Level 2	Ambaratonga 2
+	Level 3	Ambaratonga faha-3
+	Level 4	Ambaratonga faha-4
+	Libraries	Tranomboky
+	Lift	Atsangano
+	Lift (;)	Atsangano (;)
+	Lift Shadows	Manandrata aloka
+	Lift selected text	Atsangano ny lahatsoratra voafantina
+	Lifted blacks, softer contrast, muted colour	Mainty natsangana, fifanoherana malefaka kokoa, loko mangina
+	Light	Mazava
+	Light 1	Jiro 1
+	Light 2	Jiro 2
+	Light 3	Jiro 3
+	Light 4	Jiro 4
+	Light 5	Jiro 5
+	Light Angle	Zoro hazavana
+	Light Color	Loko maivana
+	Light Intensity	Fahazavana Fahazavana
+	Light Sweep	Famafana maivana
+	Light Theme	Lohahevitra maivana
+	Light Type	Karazana hazavana
+	Lighten	Manamaivana
+	Lighter Color	Loko maivana kokoa
+	Lighting Effects	Vokatry ny jiro
+	Lightning	tselatra
+	Lights & Blurs	Jiro & Manjavozavo
+	Lights & Glows	Jiro & Mamirapiratra
+	Limiter	limiter
+	Limiter Release	Famoahana limiter
+	Limiter Threshold	Fametrahana fetra
+	Line Thickness	Haben'ny tsipika
+	Line delta	Delta tsipika
+	Linear	Manaraka tsipika mahitsy
+	Linear Dodge (Add)	Linear Dodge (Ampio)
+	Linear Gradient	Gradient Linear
+	Linear Wipe	Linear Famafana
+	Linear Wipe (Legacy)	Famafana Linear (Lova)
+	Linear keyframe thinning	Linear keyframe manify
+	Linear to Log	Linear mankany Log
+	Lines +/−	Andalana +/−
+	Lines added	Niampy andalana
+	Lines deleted	Voafafa ny tsipika
+	Link	Rohy
+	Link Channels	Rohy fantsona
+	Link Media	Rohy Media
+	Link Media…	Rohy Media…
+	Link to Media	Rohy mankany amin'ny Media
+	Linked Selection	Selection mifandray
+	Linked {n} clip(s)	Ireo singa mifandraika amin'ny {n}
+	Liquid Distortion	Fanodinkodinana ranon-javatra
+	List	Lisitra
+	List Color Grading Presets	Tanisao ny preset fanasokajiana loko
+	Loaded “{name}”	Nampiditra "{name}"
+	Local Drives	Drives eo an-toerana
+	Local Projects	Tetikasa eo an-toerana
+	Locate…	Tadiavo…
+	Location	Toerana
+	Log to Linear	Hiverina any amin'ny Linear
+	Long Shadow	Aloka lava
+	Look	Jereo
+	Look LUT	Vidio ny LUT
+	Look-Ahead Time	Jereo-Ahead Time
+	Looks for a newer FilmCraft release and offers to update.	Mitady famotsorana FilmCraft vaovao kokoa ary manolotra fanavaozana.
+	Loop marked range	Loop voamarika faritra
+	Looping GIF, 640×360 at 15 fps	Mamerina GIF, 640×360 amin'ny 15 fps
+	Loudness Normalization	Normalization ny feo
+	Low	ambany
+	Low Frequency Cut	Tapaka matetika ambany
+	Low Shelf	Talantalana ambany
+	Low Shelf Gain	Ny tombony amin'ny talantalana ambany
+	Low Tone	Tone ambany
+	Lower First	Ambany Voalohany
+	Lower Left	Ambany havia
+	Lower Right	Ambany havanana
+	Lower Third – Rule	Fahatelo ambany - Fitsipika
+	Lower Third – Slab	Fahatelo ambany - Slab
+	Lower Thirds	Ampahatelony ambany
+	Luma Source	Loharano Luma
+	Luma and Chroma	Luma sy Chroma
+	Luminance Threshold	Famirapiratry ny hazavana
+	MIT OR Apache-2.0. Fonts: Inter, Noto Serif and JetBrains Mono (SIL OFL 1.1).	MIT OR Apache-2.0. Fonts: Inter, Noto Serif ary JetBrains Mono (SIL OFL 1.1).
+	MPEG audio (.mp3), joint stereo 48 kHz at 320 kbps	Audio MPEG (.mp3), stereo miaraka 48 kHz amin'ny 320 kbps
+	MPEG-4 audio (.m4a), stereo 48 kHz AAC-LC at 320 kbps	MPEG-4 audio (.m4a), stereo 48 kHz AAC-LC amin'ny 320 kbps
+	MXF OP1a, DNxHR HQ (8-bit 4:2:2), 24-bit 48 kHz PCM, start timecode	MXF OP1a, DNxHR HQ (8-bit 4: 2: 2), 24-bit 48 kHz PCM, manomboka ny code time
+	MXF OP1a, H.264 High long GOP (0.3 bits per pixel), 24-bit 48 kHz PCM	MXF OP1a, H.264 GOP lava avo (0.3 bit isaky ny piksel), 24-bit 48 kHz PCM
+	MXF OP1a, ProRes 422 HQ, 24-bit 48 kHz PCM, start timecode	MXF OP1a, ProRes 422 HQ, 24-bit 48 kHz PCM, manomboka ny kaody fotoana
+	MXF export writes integer PCM only	MXF fanondranana manoratra integer PCM ihany
+	Magnification	Haben’ny fijery
+	Magnify	Ampitomboy
+	Magnify (Legacy)	Magnify (Lova)
+	Main (8-bit; Main 10 for HDR sequences)	Main (8-bit; Main 10 ho an'ny fizarana HDR)
+	Main 10 (10-bit, HDR)	10 lehibe (10-bit, HDR)
+	Maintain Audio Pitch	Mitazona Audio Pitch
+	Maintain pitch while shuttling	Tohizo ny tohatra mandritra ny fitetezana
+	Major Radius	Radius lehibe
+	Make Offline	Ataovy an-tserasera
+	Make Offline…	Ataovy an-tserasera…
+	Make Subclip	Manaova Subclip
+	Make Subclip…	Ataovy Subclip…
+	Make Subsequence	Manaova tohiny
+	Make {n} selected clip(s) offline. Their clips show the offline slate until you link them again.	Ataovy an-tserasera ny clip {n}. Ny clip-n'izy ireo dia mampiseho ny takelaka ivelan'ny aterineto mandra-pampifandray azy ireo indray.
+	Makeup	makiazy
+	Male	lahy
+	Manage Colors	Mitantana loko
+	Manage Colors…	Tantano ny loko…
+	Manage Guides	Mitantana Guides
+	Manage Guides…	Tantano ny mpitari-dalana…
+	Manage Saved View Presets	Tantano ny preset View voatahiry
+	Map White To	Sarintany White To
+	Maps full-range levels into 16–235 (video range) with a luma curve	Sarintany ambaratonga feno amin'ny 16–235 (lalana horonan-tsary) miaraka amin'ny curve luma
+	Marker Color:	Loko marika:
+	Marker changed or was removed. Reopen it to continue.	Niova na nesorina ny marika. Sokafy indray izany hanohizana.
+	Marker owner is unavailable	Tsy misy ny tompon'ny marika
+	Markers	Marika
+	Mask Only	Maska ihany
+	Masks	Saron-tava
+	Master volume: use the Audio Track Mixer	Volume master: ampiasao ny Mixer Audio Track
+	Master · {name}	Mpitarika · {name}
+	Match Playhead	Lalao Match Playhead
+	Match Source	Loharanon'ny lalao
+	Match Source ({seq_sr} Hz)	Loharano lalao ({seq_sr} Hz)
+	Match Source – Adaptive High Bitrate	Loharanon'ny lalao – Adaptive High Bitrate
+	Match Source – Adaptive Low Bitrate	Loharano mifanandrify – Adaptive Low Bitrate
+	Match Source – Adaptive Medium Bitrate	Loharano mifanandrify – Adaptive Medium Bitrate
+	Match file properties:	Mifanaraka amin'ny fananana rakitra:
+	Match frame sets in point	Ampifanaraho amin'ny teboka ny frame mifanandrify
+	Matches each of the {n} clips on its own.	Mifanaraka amin'ny tsirairay amin'ireo clip {n}.
+	Matte Cleanup	Fanadiovana Matte
+	Maximize or Restore Active Frame	Amboary na avereno indray ny Frame Active
+	Maximize or Restore Frame Under Cursor	Amboary na avereno indray ny Frame eo ambanin'ny cursor
+	Maximum	Ambony indrindra
+	Maximum Amplitude	Amplitude ambony indrindra
+	Maximum Bit Depth	Ny halalin'ny bit faratampony
+	Maximum Block Size	Haben'ny sakana ambony indrindra
+	Maximum Blur	Manjavozavo ambony indrindra
+	Maximum Project Versions	Dikan-drafitra ambony indrindra
+	Maximum Render Quality	Ny kalitaon'ny famandrihana ambony indrindra
+	Maximum Scale	Habe ambony indrindra
+	Media Analysis	Famakafakana Media
+	Media Analysis & Transcription	Famakafakana Media & Fandikan-teny
+	Media Analysis & Transcription…	Famakafakana Media & Fandikan-teny…
+	Media Duration	Faharetan'ny haino aman-jery
+	Media Name:	Anaran'ny haino aman-jery:
+	Media Source Channels	Fantsona loharanom-baovao
+	Media Type	Karazana Media
+	Media analysis and transcriptions will be cached in the Media Cache folder. Reanalysis won't be required if the media is imported into another project on this computer.	Ny famakafakana ny haino aman-jery sy ny fandikana dia hotehirizina ao amin'ny lahatahiry Media Cache. Tsy ilaina ny fanadihadiana indray raha ampidirina amin'ny tetikasa hafa amin'ity solosaina ity ny haino aman-jery.
+	Media colour space (from file metadata): {detected}	habaka loko media (avy amin'ny metadata rakitra): {detected}
+	Media files are deleted	Voafafa ny rakitra media
+	Media files remain on disk	Ny rakitra media dia mijanona ao anaty kapila
+	Media missing	Media tsy hita
+	Median	Sanda afovoany
+	Medium	antonony
+	Medium Room	Efitra antonony
+	Memory	fahatsiarovana
+	Memory…	Fahatsiarovana…
+	Merge Captions	Manambatra Captions
+	Merge Clips	Atambatra Clips
+	Merge Clips…	Atambatra Clips…
+	Merge selected captions	Atambatra ny lohateny voafantina
+	Merged PRs	PRs natambatra
+	Merged clip created	Noforonina ny clip natambatra
+	Metadata Display	Fampisehoana metadata
+	Metadata Display…	Fampisehoana metadata…
+	Meter Input(s) Only	Meter Input(s) Ihany
+	Method	Fomba
+	Method:	fomba:
+	Midpoint	Teboka afovoany
+	Midtones Lightness	Midtones Fahazavana
+	Milliseconds	Miliseconds
+	Minimize All Tracks	Ahenao ny lalana rehetra
+	Minimum	Ambany indrindra
+	Minimum time	Fotoana farany ambany
+	Minimum time interval thinning	Fanelanelanana ny fotoana kely indrindra
+	Mirror	fitaratra
+	Missing	Tsy hita
+	Missing font replacement	Tsy misy fanoloana endritsoratra
+	Miter join	Mitre join
+	Miter limit	Mitra fetra
+	Mixdown video	Video Mixdown
+	Mixed Crystals	Crystal mifangaro
+	Model	Modely
+	Models	Modely
+	Modifier held / selected	Notazonina / nofantenana ny fanovana
+	Modify	Ovaina
+	Modify Clip: Audio Channels	Ovay Clip: Channels Audio
+	Modify Clip: Timecode	Ovao Clip: Timecode
+	Modulation Rate	Ny tahan'ny Modulation
+	Monochrome toned cyan-blue	Monochrome toned cyan-manga
+	Monochrome toned warm brown	Monochrome toned volontsôkôlà mafana
+	Monospace only	Monospace ihany
+	More colour in the less saturated areas	Loko bebe kokoa amin'ny faritra tsy dia be loatra
+	More presets…	Preset bebe kokoa…
+	More transport controls	Fanaraha-maso fitaterana bebe kokoa
+	Mosaic	Mosaika
+	Mosaic (Legacy)	Mosaika (Lova)
+	Motion Graphics Template…	Modely sary mihetsika…
+	Move	Mifindra
+	Move All Audio Targets Down	Alefaso midina ny tanjona audio rehetra
+	Move All Audio Targets Up	Alefaso miakatra ny tanjona audio rehetra
+	Move All Video Targets Down	Alefaso midina ny lasibatra rehetra
+	Move All Video Targets Up	Atsofohy miakatra ny tanjona vidéo rehetra
+	Move Selection Down	Alefaso midina ny Selection
+	Move Selection End	Afindrao ny Fifidianana farany
+	Move Selection Home	Alefaso ny Selection Home
+	Move Selection Left	Alefaso ankavia ny fifantenana
+	Move Selection Page Down	Afindrao midina ny pejy fifantenana
+	Move Selection Page Up	Alefaso miakatra ny pejy fifantenana
+	Move Selection Right	Afindrao miankavanana ny safidy
+	Move Selection Up	Alefaso ny Selection ambony
+	Move clips to the lowest track possible	Alefaso any amin'ny làlana ambany indrindra ny clips
+	Move source clips to Processed Clips bin	Alefaso any amin'ny fitoeran'ny Clips efa voavoatra ny clip loharano
+	Movie	Sarimihetsika
+	Movie (audio and video)	Sarimihetsika (peo sy horonan-tsary)
+	Movies, audio and stills from disk	Sarimihetsika, feo ary sary mihetsika avy amin'ny kapila
+	Multi-Camera	Fakan-tsary marobe
+	Multi-Camera Audio Follows Video	Multi-Camera Audio manaraka Video
+	Multi-Camera Layout	Fametrahana fakan-tsary maro
+	Multi-Camera Record On/Off (0)	Firaketana fakan-tsary marobe mandeha / maty (0)
+	Multi-Camera Record On/Off Toggle	Firaketana fakan-tsary marobe On/Off Toggle
+	Multi-Camera Record off	Mijanona ny firaketana fakan-tsary marobe
+	Multi-Camera Record on	Firaketana fakan-tsary marobe mandeha
+	Multi-Camera Selection Top Down	Fifantenana fakan-tsary marobe ambony ambany
+	Multi-camera source sequence with {n} camera(s)	Loharanon'ny fakantsary maro miaraka amin'ny fakan-tsary {n}
+	Multiple Clips Selected	Clip maro no voafantina
+	Multiply	Ampitomboina
+	Multitap Delay	Fanemorana Multitap
+	Music	Mozika
+	Mute	Mangina
+	Mute Send	Alefaso mangina
+	Mute input during timeline recording	Ampangina ny fampidirana mandritra ny firaketana an-tsoratra
+	My Shortcuts	Ny hitsin-dàlanako
+	Name	Anarana
+	Name (A–Z)	Anarana (A–Z)
+	Name Color	Loko anarana
+	Name Size	Haben'ny anarana
+	Name and role on a coloured slab that widens with the name.	Anarana sy anjara asa eo amin'ny takelaka miloko mivelatra miaraka amin'ny anarana.
+	Name over a thin rule that always matches the name's width.	Anarana eo ambonin'ny fitsipika manify izay mifanandrify hatrany amin'ny sakan'ilay anarana.
+	Name:	Anarana:
+	Narrow	tery
+	Navigate to End of Segment	Mandehana mankany amin'ny faran'ny fizarana
+	Navigate to Next Line	Mandehana mankany amin'ny Next Line
+	Navigate to Next Word	Mandehana mankany amin'ny Next Word
+	Navigate to Previous Line	Mandehana mankany amin'ny andalana teo aloha
+	Navigate to Previous Word	Mandehana mankany amin'ny Teny teo aloha
+	Navigate to Start of Segment	Mandehana any amin'ny Start of Segment
+	Navigation	Fitetezana
+	Neon Color	Loko neon
+	Nested Sequence Name	Anaran'ny filaharana
+	Nest…	akany…
+	Network	Tambajotra
+	Neutral Mono	Mono tsy miandany
+	New	Vaovao
+	New Bin	Ny Bin
+	New Bin From Selection	Biby vaovao avy amin'ny Selection
+	New Color Matte	Loko vaovao matte
+	New Ellipse	Ellipse vaovao
+	New Item	Zavatra vaovao
+	New Layer	Layer vaovao
+	New Media Browser Panel	Vaovao Media Browser Panel
+	New Offline File	File an-tserasera vaovao
+	New Project Panel	Panel Tetikasa Vaovao
+	New Project Shortcut	Tetikasa Shortcut vaovao
+	New Rectangle	Rectangle vaovao
+	New Search Bin	Fikarohana vaovao
+	New Sequence	Sequence vaovao
+	New Sequence From Clip	Sequence vaovao avy amin'ny Clip
+	New Submix	Submix vaovao
+	New Text	Lahatsoratra vaovao
+	New Text Layer	Layer Text vaovao
+	New {format} track	Vaovao mifandraika amin'ny {format}
+	Next	Manaraka
+	Next Appearance Mode	Fomba fisehoana manaraka
+	Next Multi-Camera Page	Pejy fakan-tsary maro manaraka
+	Next in Sequence	Manaraka amin'ny Sequence
+	Next in Track	Manaraka amin'ny Track
+	Next page	Pejy manaraka
+	Next to original media files	Manaraka ny rakitra media tany am-boalohany
+	Next to the media	Manaraka ny haino aman-jery
+	Next to the original media, in a Proxies folder	Manaraka ny haino aman-jery voalohany, ao anaty lahatahiry Proxies
+	Next: {name}	Manaraka: {name}
+	Night	alina
+	Night Exterior	alina ivelany
+	No	Tsia
+	No Fields (Progressive Scan)	Tsy misy saha (Skandina mandroso)
+	No Motion	Tsy misy Motion
+	No Scroll	Tsy misy horonam-boky
+	No background jobs.	Tsy misy asa ambadika.
+	No candidates yet — Search a folder or Locate the file.	Tsy mbola misy kandidà - Mitadiava lahatahiry na tadiavo ny rakitra.
+	No captions on this track. Press + to add one at the playhead.	Tsy misy caption amin'ity hira ity. Tsindrio + raha te hanampy iray amin'ny playhead.
+	No contributor data was built into this copy.	Tsy nisy angona mpandray anjara natsangana tamin'ity kopia ity.
+	No effects	Tsy misy vokany
+	No events.	Tsy misy hetsika.
+	No export preset named `{name}`	Tsy misy preset fanondranana antsoina hoe `{name}`
+	No markers	Tsy misy marika
+	No markers. Press M to add one.	Tsy misy marika. Tsindrio M raha te hanampy iray.
+	No matching captions.	Tsy misy caption mifanentana.
+	No matching commands	Tsy misy baiko mifanandrify
+	No matching markers	Tsy misy marika mifanandrify
+	No matching text.	Tsy misy lahatsoratra mifanandrify.
+	No model credits were built into this copy.	Tsy nisy crédit modely natsangana tamin'ity kopia ity.
+	No multi-camera clip at the playhead	Tsy misy clip fakan-tsary marobe amin'ny playhead
+	No plugins are installed. Changes will take effect the next time you start FilmCraft.	Tsy misy plugins napetraka. Ny fanovana dia hisy fiantraikany amin'ny manaraka rehefa manomboka FilmCraft ianao.
+	No presets folder: the app has no data directory	Tsy misy lahatahiry preset: tsy misy lahatahiry data ny fampiharana
+	No saved colors	Tsy misy loko voatahiry
+	No saved guide templates.	Tsy misy maodely mpitari-dalana voatahiry.
+	No sequence open	Tsy misy filaharana misokatra
+	No source clip open	Tsy misy loharano misokatra
+	No templates match.	Tsy misy môdely mifanentana.
+	No text graphics in this sequence. Add text with the Type tool.	Tsy misy sary an-tsoratra amin'ity filaharana ity. Ampio lahatsoratra miaraka amin'ny fitaovana Type.
+	Noise	Rivotra
+	Noise (Legacy)	Noise (Lova)
+	Noise Level	Ambaratonga tabataba
+	Noise Reduction/Restoration	Fampihenana/Famerenana amin'ny laoniny
+	Noise Type	Karazana tabataba
+	Non-Additive Dissolve	Tsy additive levona
+	None	Tsy misy
+	Normal	Mahazatra
+	Normalize All Peaks to:	Normalize ny peaks rehetra ho:
+	Normalize Max Peak to:	Normalize ny Max Peak ho:
+	Normalize Mix Track to:	Normalize Mix Track ho:
+	Not Now	Tsy izao
+	Not matched yet	Mbola tsy mifanaraka
+	Not supported by FilmCraft's encoders yet	Tsy mbola tohanan'ny FilmCraft's encoders
+	Not supported in FilmCraft yet	Tsy mbola tohana amin'ny FilmCraft
+	Notch 1	Ampahany 1
+	Notch 2	Ampahany 2
+	Notch 3	Ampahany 3
+	Notch 4	Ampahany 4
+	Notch 5	Ampahany 5
+	Notch 6	Ampahany 6
+	Notes	Fanamarihana
+	Notes for this project: to-dos, instructions, frame numbers… Saved with the project.	Fanamarihana ho an'ity tetikasa ity: to-do, toromarika, laharan-kira… Voatahiry miaraka amin'ny tetikasa.
+	Nothing found with that name.	Tsy nisy hita tamin'io anarana io.
+	Nothing is assigned to this key	Tsy misy na inona na inona omena an'io fanalahidy io
+	Nudge Clip Selection Left Five Frames	Fifantenana Clip Nudge Ankavia Frame Dimy
+	Nudge Clip Selection Left One Frame	Fifantenana Clip Nudge Ankavia Iray
+	Nudge Clip Selection Right Five Frames	Fifantenana Clip Nudge Five Dimy havanana
+	Nudge Clip Selection Right One Frame	Fifantenana Clip Nudge Right Frame iray
+	Nudge Selected Object down by five	Nudge zavatra voafantina midina dimy
+	Nudge Selected Object down by one	Nudge zavatra voafantina midina iray
+	Nudge Selected Object to left by five	Nudge zavatra voafantina hiankavia amin'ny dimy
+	Nudge Selected Object to left by one	Nudge zavatra voafantina hiankavia amin'ny iray
+	Nudge Selected Object to right by five	Atsofohy amin'ny dimy ny zavatra voafantina miankavanana
+	Nudge Selected Object to right by one	Asio zavatra voafantina miankavanana amin'ny iray
+	Nudge Selected Object up by five	Nisondrotra dimy ny zavatra voafantina
+	Nudge Selected Object up by one	Nudge zavatra voafantina miakatra iray
+	Nudge Volume +1dB	Volavolan'ny Nudge +1dB
+	Nudge Volume +3dB	Volavolan'ny Nudge +3dB
+	Nudge Volume -1dB	Volavolan'ny Nudge -1dB
+	Nudge Volume -3dB	Volavolan'ny Nudge -3dB
+	Number Of Echoes	Isan'ny Ako
+	Number of Audio Clips:	Isan'ny raki-peo:
+	Number of Channels:	Isan'ny fantsona:
+	Number of Harmonics	Isan'ny Harmônika
+	Numbered BMP stills (24-bit)	BMP misy laharana (24-bit)
+	Numbered DPX stills (10-bit RGB)	DPX misy laharana (10-bit RGB)
+	Numbered JPEG stills (quality 90)	Sarimihetsika JPEG misy laharana (kalitao 90)
+	Numbered OpenEXR stills (half float, linear, uncompressed)	Fametrahana OpenEXR misy laharana (antsasaky ny mitsingevana, tsipika, tsy voatsindry)
+	Numbered PNG stills at the sequence's frame size	Mbola misy laharana PNG amin'ny haben'ny sarin'ny filaharana
+	Numbered TIFF stills (RGB, 8-bit)	TIFF misy laharana (RGB, 8-bit)
+	Numbered Targa stills (24-bit, uncompressed)	Tsarga misy laharana (24-bit, tsy voatsindry)
+	OK	Ekena
+	OMF Title:	Lohateny OMF:
+	Obsolete	Lany andro
+	Off	Tsy mandeha
+	Offline	an-tserasera
+	Offline All	Offline Rehetra
+	Offline File…	rakitra an-tserasera…
+	Offset (Turbulence)	Offset (Fikorontanana)
+	Offset Audio by:	Offset Audio nataon'i:
+	Offset From	Offset Avy amin'ny
+	On	Mandeha
+	On Original Image	Ao amin'ny sary tany am-boalohany
+	On Transparent	Amin'ny mangarahara
+	Opacity	Taha tsy mangarahara
+	Opacity 0 → 100 % over the first second	Opacity 0 → 100 % nandritra ny segondra voalohany
+	Opacity 100 → 0 % over the last second	Opacity 100 → 0 % nandritra ny segondra farany
+	Open	Sokafana
+	Open Ingest Settings	Sokafy ny Settings Ingest
+	Open Link	Sokafy Rohy
+	Open Most Recent	Sokafy farany indrindra
+	Open Presets Folder	Sokafy ny lahatahiry Presets
+	Open Project…	Sokafana ny tetikasa…
+	Open Recent	Sokafy vao haingana
+	Open Search	Sokafy ny Fikarohana
+	Open a sequence to export	Sokafy ny filaharana hanondrana
+	Open a sequence to search its graphics	Sokafy ny filaharana hikaroka ny sariny
+	Open a sequence to see its transcript	Sokafy ny filaharana hahitana ny dikan-teny
+	Open a sequence to work with captions	Sokafy ny filaharana hiasa miaraka amin'ny lohateny
+	Open in New Tab	Sokafy amin'ny Tab Vaovao
+	Open in New Window	Sokafy amin'ny varavarankely vaovao
+	Open in Place	Misokatra amin'ny toerana
+	Open in Source Monitor	Sokafy amin'ny Source Monitor
+	Open in Timeline	Sokafy amin'ny Timeline
+	Open in new window	Sokafy amin'ny varavarankely vaovao
+	Open in place	Misokatra amin'ny toerana
+	Open new tab	Sokafy ny tabilao vaovao
+	Open this address in your browser yourself:	Sokafy amin'ny navigateur anao ity adiresy ity:
+	Opened {url}	Misokatra {url}
+	Opens in your web browser: {url}	Mivoha amin'ny tranokalanao: {url}
+	Opens this address in your web browser	Sokafy amin'ny mpitety tranonkalanao ity adiresy ity
+	Opens up the shadows	Manokatra ny aloka
+	Options	Safidy
+	Options:	Safidy:
+	Order	Filaharana
+	Ordering:	Manafatra:
+	Orientation	Fitodiky ny pejy
+	Out	Hivoaka
+	Out: {name}	Avo: {name}
+	Outer	ivelany
+	Outgoing	Mivoaka
+	Output	Vokatra
+	Output Mapping	Mapping Output
+	Output color space: scene-linear Rec. 709	Espace loko mivoaka: Scene-linear Rec. 709
+	Outside	Any ivelany
+	Outside Color	Loko ivelany
+	Overflow	Mihoatra
+	Override media colour space:	Sokafy ny habaka loko media:
+	Overwrite	Manorata
+	Overwrite (.)	Soso-kevitra (.)
+	Overwrite Edit	Hanova ny fanovana
+	Overwrite with Current View	Soraty amin'ny View Current
+	PNG or JPEG file	PNG na JPEG rakitra
+	Page Peel	Peel Peel
+	Page Scroll	Horonan-taratasy
+	Page Turn	Fihodinana pejy
+	Page {page} of {pages}	Pejy faha-{page} amin’ny {pages}
+	Paint Bucket	Siny fandokoana
+	Paint On Black	Loko amin'ny mainty
+	Paint On Original Image	Loko amin'ny sary tany am-boalohany
+	Paint On Transparent	Loko amin'ny mangarahara
+	Paint On White	Loko amin'ny fotsy
+	Paint Style	Loko Style
+	Paint Surface	Loko Surface
+	Pan (Y Axis)	Pan (Axis Y)
+	Pan / balance (drag; double-click: centre)	Pan / fifandanjana (tarika; kitiho indroa: afovoany)
+	Panel Wipe	Famafana Panel
+	Panel shortcuts override application shortcuts while that panel has focus	Ny hitsin-dàlana amin'ny tontonana dia manafoana ny hitsin-dàlana amin'ny fampiharana raha toa ka mifantoka io tontonana io
+	Parade Type	Karazana matso
+	Paragraph Text	Fehintsoratra Andininy
+	Paste	Apetaka
+	Paste Attributes	Apetaho ny toetra
+	Paste Attributes…	Apetaho ny toetra…
+	Paste Insert	Apetaho Insert
+	Path	Lalana
+	Path Points	Teboka lalana
+	Path: {path}	Lalana: {path}
+	Pause Media Encoder queue during playback	Atsaharo ny filaharana Media Encoder mandritra ny playback
+	Paused Resolution	Fanapahan-kevitra miato
+	Peak Amplitude: {peak}	Amplitude ambony indrindra: {peak}
+	Pen Tool	Fitaovana Pen
+	Per line	Isaky ny andalana
+	Percent Blur	Manjavozavo isan-jato
+	Perspective	Fomba fijery
+	Phase Difference	Fahasamihafana dingana
+	Phone Call	Antso an-telefaona
+	Phosphor Color	Loko phosphore
+	Photocopy	Fotokopia
+	Photocopy Color	Loko kopia
+	PiP 35% Upper Right	PiP 35% ambony havanana
+	Picture-in-picture: 35 % scale in the upper right	Sary an-tsary: 35 % mizana eo an-kavanana ambony
+	Pillow	ondana
+	Pin Vertical	Pin mitsangana
+	Pixel Aspect Ratio:	Aspect ratio Pixel:
+	Place files dropped onto the Timeline directly on the Timeline	Apetraho eo amin'ny Timeline mivantana eo amin'ny Timeline ny rakitra
+	Placement	Fametrahana
+	Placement:	Fametrahana:
+	Play Around	Lalao Manodidina
+	Play Around Edit (Space loops, Shift+K once)	Milalao manodidina ny fanitsiana (Space loops, Shift+K indray mandeha)
+	Play In to Out	Lalao In to Out
+	Play In to Out with Preroll/Postroll	Milalao In to Out miaraka amin'ny Preroll/Posroll
+	Play Source	Lalao Source
+	Play after rendering previews	Milalao aorian'ny famandrihana mialoha
+	Play audio while scrubbing in Source and Program Monitors	Alefaso ny feo rehefa mikosoka ao amin'ny Source and Program Monitors
+	Play from Playhead to Out Point	Lalao Playhead mankany Out Point
+	Play-Stop Toggle (Space)	Play-Stop Toggle (Espace)
+	Playback Resolution	Fanapahan-kevitra Playback
+	Playback starts the pre-roll before the playhead (or the In point); with In/Out marked, recording punches in and out there.	Ny playback dia manomboka ny pre-roll alohan'ny playhead (na ny In point); misy marika In/Out, mirakitra totohondry ao anatiny sy ivelany.
+	Playhead	Fanondro ny toerana vakina
+	Playhead position determines trim monitor loop playback	Ny toeran'ny playhead dia mamaritra ny famerenan'ny loop monitor
+	Point 1	Vidin'ny 1
+	Point 1 Color	Ireo singa mifandraika amin'ny 1
+	Point 1 Latitude	Ireo singa mifandraika amin'ny 1
+	Point 1 Longitude	Ireo singa mifandraika amin'ny 1
+	Point 2	Vidin'ny 2
+	Point 2 Color	Ireo singa mifandraika amin'ny 2
+	Point 2 Latitude	Ireo singa mifandraika amin'ny 2
+	Point 2 Longitude	Ireo singa mifandraika amin'ny 2
+	Point 3	Vidin'ny 3
+	Point 3 Color	Ireo singa mifandraika amin'ny 3
+	Point 3 Latitude	Ireo singa mifandraika amin'ny 3
+	Point 3 Longitude	Ireo singa mifandraika amin'ny 3
+	Point 4	Vidin'ny 4
+	Point 5	Vidin'ny 5
+	Point 6	Vidin'ny 6
+	Point 7	Vidin'ny 7
+	Point 8	Vidin'ny 8
+	Pointer Color	Loko fanondro
+	Points	Teboka
+	Policy	Politika
+	Polygon Sides	Lafiny polygon
+	Portuguese	Portiogey
+	Position	Toerana
+	Position & Rotation	Toerana & Fihodinana
+	Position Amount	Haben'ny toerana
+	Position, Scale & Rotation	Toerana, mizana & fihodinana
+	Position, Scale, Rotation	Toerana, Scale, Rotation
+	Position:	toerana:
+	Position: bottom	Toerana: ambany
+	Position: middle	Toerana: afovoany
+	Position: top	Toerana: ambony
+	Post-roll:	Taorian'ny horonan-taratasy:
+	Pre-Delay	Fanemorana mialoha
+	Pre-roll:	mialoha ny horonana:
+	Preferences	Fikirakirana
+	Prefix	Tovona
+	Presence Lift	Fanandratana ny fanatrehana
+	Preserve Luminosity	Tehirizo ny Luminosity
+	Preserve Scale	Mitahiry Scale
+	Preset	Fikirakirana efa vonona
+	Preset library is up to date	Ny trano famakiam-boky efa nomanina dia nohavaozina
+	Preset library updated	Nohavaozina ny tranomboky preset
+	Preset library updated: {imported} loaded, {removed} removed	Nohavaozina ny tranomboky preset: {imported} voapetraka, {removed} nesorina
+	Preset name	Anaran'ny preset
+	Preview	Topi-maso
+	Preview Area	Faritra Preview
+	Previous	Teo aloha
+	Previous Multi-Camera Page	Pejy fakan-tsary teo aloha
+	Previous in Sequence	Teo aloha amin'ny Sequence
+	Previous in Track	Teo aloha amin'ny Track
+	Previous page	Pejy teo aloha
+	Processing Options	Safidy fanodinana
+	Program	Programa
+	Programme left → device output {l}, right → device output {r}{dev}. Outputs beyond the device's channels fall back to 1 and 2.	Fandaharana ankavia → famoahana fitaovana {l}, havanana → famoahana fitaovana {r}{dev}. Miverina any amin'ny 1 sy 2 ny vokatra ivelan'ny fantsonan'ilay fitaovana.
+	Progress	Fandrosoana
+	Progressive	Mandroso
+	Project	Tetikasa
+	Project Auto Save:	Tetikasa Auto Save:
+	Project Colors	Lokon'ny tetikasa
+	Project Manager	Mpitantana tetikasa
+	Project Manager: writing {path}	Mpitantana tetikasa: fanoratana {path}
+	Project Manager…	Mpitantana tetikasa…
+	Project Metadata	Metadata tetikasa
+	Project Notes	Notes Project
+	Project Settings	Tetikasa tetikasa
+	Project: {name}	Tetikasa: {name}
+	Projects	Tetikasa
+	Project…	Tetikasa…
+	Properties	Toetra
+	Proxies are made in the background and attached when done. Export always uses full-resolution media.	Ny proxy dia atao ao ambadika ary apetaka rehefa vita. Mampiasa haino aman-jery feno vahaolana foana ny fanondranana.
+	Proxy	proxy
+	Pull Motion	Misintona Motion
+	Pulls highlights and whites down	Misintona misongadina sy fotsy midina
+	Purple	Volomparasy
+	Push	Tosika
+	Push (Legacy)	Push (Lova)
+	Quality	kalitao
+	Quality (CRF)	kalitao (CRF)
+	Queue ({n})	Filaharana ({n})
+	Quick Export	Export haingana
+	Quick Export: open a sequence first	Export haingana: sokafy aloha ny filaharana
+	Quick Export: {path}	Fanondranana haingana: {path}
+	QuickTime, APV 422-10 (10-bit 4:2:2), 24-bit 48 kHz PCM	QuickTime, APV 422-10 (10-bit 4: 2: 2), 24-bit 48 kHz PCM
+	QuickTime, APV 422-12 (12-bit 4:2:2), 24-bit 48 kHz PCM	QuickTime, APV 422-12 (12-bit 4: 2: 2), 24-bit 48 kHz PCM
+	QuickTime, DNxHR HQ (8-bit 4:2:2), 24-bit 48 kHz PCM	QuickTime, DNxHR HQ (8-bit 4: 2: 2), 24-bit 48 kHz PCM
+	QuickTime, ProRes 4444 (4:4:4) with alpha channel, 24-bit 48 kHz PCM	QuickTime, ProRes 4444 (4: 4: 4) miaraka amin'ny fantsona alpha, 24-bit 48 kHz PCM
+	Quit FilmCraft	Atsaharo ny FilmCraft
+	RAM reserved for other applications	RAM natokana ho an'ny fampiharana hafa
+	RGB-White	RGB-fotsy
+	Radial Wipe	Famafana radial
+	Radial Wipe (Legacy)	Famafana Radial (Lova)
+	Radio Announcer	Radio Mpanambara
+	Random	Kisendrasendra
+	Random Seed	Voa kisendrasendra
+	Range	Sarona
+	Range marker	Famantarana isan-karazany
+	Rate Stretch Tool	Fitaovana fanenjanana sara
+	Rays Only	Rays ihany
+	Razor Tool	Fitaovana hareza
+	Read	Vakio
+	Read Video Scopes	Vakio ny Video Scopes
+	Ready	Vonona
+	Real name	tena anarana
+	Recent	Vao haingana
+	Recognize when different speakers are talking	Fantaro rehefa miresaka ireo mpandahateny samihafa
+	Reconnect Full Resolution Media…	Ampifandraiso indray ny haino aman-jery feno fanapahan-kevitra…
+	Record (voice-over on the record-enabled track)	Record (feo amin'ny làlam-peo)
+	Recorded {n} multi-camera cut(s)	Voarakitra an-tsoratra {n} fakantsary maro notapatapahina (s)
+	Recording voice-over…	Mandrakitra feo-over…
+	Recover	Alaina indray
+	Recover Unsaved Changes	Avereno ny fanovana tsy voatahiry
+	Recover Unsaved Changes…	Avereno ny fanovana tsy voatahiry…
+	Recover unsaved changes from {when}?	Avereno ny fanovana tsy voatahiry amin'ny {when}?
+	Recovery copy: {dir}	Kopia fanarenana: {dir}
+	Rectangle	efajoro
+	Rectangle Tool	Fitaovana rectangle
+	Red	mena
+	Red Curve	Curve mena
+	Red Power	Hery mena
+	Red-Blue	Mena-manga
+	Red-Green	Mena-maitso
+	Red-Red	Mena-mena
+	Redo	Averina atao
+	Reduce Axis	Ahena ny Axis
+	Reduce By	Ahena Amin'ny
+	Reduce Interlace Flicker	Ahena ny Flicker Interlace
+	Reduce Noise	Ahena ny tabataba
+	Reduce Reverb	Ahena ny Reverb
+	Reduce Rumble	Ahena ny Rumble
+	Reference  {tc}	Vidiny {tc}
+	Reference track:	Lalana fanondroana:
+	Reference: next frame	Reference: sary manaraka
+	Reference: previous frame	Reference: frame teo aloha
+	Reflected	Hita taratra
+	Reflection Center	Foiben'ny fisaintsainana
+	Refresh	Havaozina
+	Refresh Changed Media	Havaozy ny Media niova
+	Refresh Project	Tetikasa fanavaozana
+	Refresh Sort Order	Havaozina Sort Order
+	Refresh growing Files Every	Havaozy ny rakitra mitombo isaky ny
+	Relaxed	Miadana
+	Release	Famotsorana
+	Release Time	Fotoana famoahana
+	Relief	Fanamaivanana
+	Relink others automatically	Ampifandraiso ho azy ny hafa
+	Remaining	sisa
+	Remix Tool	Fitaovana Remix
+	Remixed to {seconds} s	Averina amin'ny {seconds} s
+	Remixing music to a target duration is not available yet. Trim the clip and add a crossfade instead.	Mbola tsy misy ny famerenana mozika amin'ny faharetan'ny kendrena. Hetezo ny clip ary asio crossfade kosa.
+	Remove	Esorina
+	Remove Attributes	Esory ny toetra
+	Remove Attributes…	Esory ny toetra…
+	Remove Audio from AV Clip	Esory Audio amin'ny AV Clip
+	Remove Custom Color	Esory ny loko manokana
+	Remove Effect	Esory ny Effect
+	Remove Filler Words	Esory ny teny famenoana
+	Remove Fringe	Esory ny sisiny
+	Remove Media Cache Files	Esory ny Media Cache Files
+	Remove Pauses	Esory ny fiatoana
+	Remove Row	Esory ny laharana
+	Remove Send	Esory ny Send
+	Remove Unused	Esory tsy ampiasaina
+	Remove filler words	Esory ny teny famenoana
+	Remove from Favorites	Esory amin'ny Favorites
+	Remove from favorites	Esory amin'ny favori
+	Remove keyframe	Esory ny keyframe
+	Remove saved color	Esory ny loko voatahiry
+	Rename	Ovaina anarana
+	Rename…	Ovaina anarana…
+	Render Edit in Audition files to:	Avereno ny fanovana ao amin'ny rakitra Audition amin'ny:
+	Render In to Out	Hiverina any amin'ny Out
+	Render at Maximum Depth	Render amin'ny halalin'ny ambony indrindra
+	Render audio clip effects	Ampidiro ny vokatry ny clip audio
+	Render audio when rendering video	Avereno feo rehefa manao video
+	Rendered preview	Mijery mialoha
+	Renderer:	Mpanonta:
+	Rendering:	Fandikana:
+	Repair	fanamboarana
+	Repeat Edge Pixels	Avereno ny Edge Pixels
+	Replace	Soloina
+	Replace Color	Soloy loko
+	Replace File	Soloina ny rakitra
+	Replace Fonts in Projects	Soloy ny endritsoratra amin'ny tetikasa
+	Replace Fonts in Projects…	Soloy ny endritsoratra amin'ny tetikasa…
+	Replace With Clip	Soloy Clip
+	Replace With Clip From Source Monitor	Soloy amin'ny Clip avy amin'ny Source Monitor
+	Replace:	Soloina:
+	Replaced {n} font uses	Nosoloina ny fampiasana endritsoratra {n}
+	Replicate	Replika
+	Report an Issue…	Mitatitra olana…
+	Report an issue	Mitatitra olana
+	Reset	Averina amin’ny laoniny
+	Reset All Parameters	Avereno ny paramètre rehetra
+	Reset Duration	Avereno ny faharetana
+	Reset Interface Zoom	Avereno ny Zoom Interface
+	Reset to As Shot	Avereno amin'ny As Shot
+	Reset to Grid	Hiverina any amin'ny Grid
+	Reset to Saved Layout	Avereno any amin'ny Saved Layout
+	Reset…	Averina amin’ny laoniny…
+	Resize floating panel	Hanova ny haben'ny tontonana mitsingevana
+	Responsive Design - Position	Famolavolana mamaly - Toerana
+	Responsive Design - Time	Famolavolana mamaly - Fotoana
+	Responsive Design – Time remaps the graphic's layer keyframes; clip effects like Opacity and Motion keep media time	Famolavolana Responsive - Mamerina ny sarin'ny kisary sosona ny fotoana; Ny fiantraikan'ny clip toy ny Opacity sy Motion dia mitazona ny fotoanan'ny media
+	Restore	Averina
+	Restore Arrangement	Avereno ny fandaharana
+	Restore Captions from Source Clip	Avereno ny lohateny avy amin'ny Source Clip
+	Restore Frame	Avereno indray ny Frame
+	Restore Original	Avereno ny Original
+	Restore View Preset	Avereno ny View Preset
+	Restore Workspace	Avereno ny Workspace
+	Restore open sequences when opening projects	Avereno ny filaharana misokatra rehefa manokatra tetikasa
+	Restrict Trims To Subclip Boundaries	Fehezo ny trims amin'ny sisintany subclip
+	Result	Vokatra
+	Resulting Project	Tetikasa vokatra
+	Reveal Log Files…	Asehoy ny rakitra log…
+	Reveal Nested Sequence	Asehoy ny filaharan'ny Nested
+	Reveal Original Image	Asehoy ny sary tany am-boalohany
+	Reveal Project in Finder…	Asehoy ny tetikasa ao amin'ny Finder…
+	Reveal Sequence in Project	Asehoy ny filaharan'ny tetikasa
+	Reveal in Finder	Asehoy amin'ny Finder
+	Reveal in Project	Asehoy amin'ny tetikasa
+	Reverb Amount	Reverb Habe
+	Reverse	Mivadika
+	Reverse Field Dominance	Fanjakazakana an-tsaha
+	Reverse Speed	Haingana mivadika
+	Reverse the order	Avereno ny baiko
+	Revert	Averina amin’ny kinova voatahiry
+	Revert Remix	Avereno Remix
+	Revert to the preset's colors and names	Avereno amin'ny loko sy ny anaran'ny preset
+	Review	Fandinihana
+	Right	Ankavanana
+	Right - Left	Ankavanana - Ankavia
+	Right - Right	Marina - Marina
+	Right Align Text	Ahitsio Havanana ny soratra
+	Right align text	Ahitsio havanana ny lahatsoratra
+	Right channel to device output	Fantsona havanana mankany amin'ny fivoahan'ny fitaovana
+	Right to left	Miankavanana miankavia
+	Ripple Edit, Shifting Trailing Clips	Ripple Edit, Mamindra clips
+	Ripple Trim Previous Edit to Playhead	Ripple Trim Previous Fanovana amin'ny Playhead
+	Ripple trim adds edits to keep both sides of trim in sync	Ny ripple trim dia manampy fanovana mba hitazonana ny lafiny roa amin'ny trim ho sync
+	Room Size	Haben'ny efitrano
+	Rotation	Fihodinana
+	Rotation Amount	Haben'ny fihodinana
+	Round cap	Satroka boribory
+	Round join	Mitambatra boribory
+	Rounded Crop	Vorona boribory
+	Rows	Andalana
+	Rule Color	Loko fitsipika
+	Russian	Rosiana
+	Rusty Color	Loko harafesina
+	SMPTE HD bars with 1 kHz reference tone	SMPTE Bara HD miaraka amin'ny feo fanondro 1 kHz
+	Safe graphics mode: {mode}	Mode sary azo antoka: {mode}
+	Same as Project	Mitovy amin'ny Project
+	Sample Rate	Sample taha
+	Sample Rate:	tahan'ny santionany:
+	Sample Size	Haben'ny santionany
+	Saturation at 50 %	Savotra amin'ny 50%
+	Save	Tehirizina
+	Save .cfa and .pek media cache files next to original media files when possible	Tehirizo ny rakitra cache media .cfa sy .pek eo akaikin'ny rakitra media tany am-boalohany raha azo atao
+	Save All	Tehirizina daholo
+	Save Arrangement…	Tehirizo ny fandaharana…
+	Save As New View Preset	Tehirizo ho Fijery vaovao preset
+	Save As…	Tehirizina amin’ny anarana hafa…
+	Save Changes to this Workspace	Tehirizo ny fanovana amin'ity toeram-piasana ity
+	Save Guides as Template	Tehirizo ny Guides ho Modely
+	Save Guides as Template…	Tehirizo ireo mpitari-dalana ho modely…
+	Save Preset…	Tehirizo Preset…
+	Save Project	Tehirizina ny tetikasa
+	Save a Copy…	Tehirizina ny dika mitovy…
+	Save as New Workspace…	Tehirizo ho toy ny toeram-piasana vaovao…
+	Save as Template	Tehirizina ho môdely
+	Save as Template…	Tehirizina ho môdely…
+	Save changes to “{project_name}” before closing?	Tehirizo ny fanovana amin'ny "{project_name}" alohan'ny hanakatona?
+	Save color	Tehirizo ny loko
+	Save current settings as:	Tehirizo ho toy ny:
+	Save preset as:	Tehirizo preset ho:
+	Saved as a FilmCraft graphics template (.fcgt) in your templates folder.	Voatahiry ho môdely sary FilmCraft (.fcgt) ao amin'ny lahatahiry môdely anao.
+	Saved preset “{name}”	Voatahiry preset "{name}"
+	Saved template {path}	Môdely voatahiry {path}
+	Saves the view, columns, sort, thumbnail and font size.	Mitahiry ny fijery, tsanganana, fanasokajiana, thumbnail ary haben'ny endritsoratra.
+	Saves this session's log and shows it in your file manager.	Mitahiry ny diarin'ity session ity ary asehoy ao amin'ny mpitantana ny rakitrao.
+	Scale	mizana
+	Scale (Degrees)	Scale (Ambaratonga)
+	Scale Amount	Haben'ny Scale
+	Scale From	Scale avy amin'ny
+	Scale Height	Haavony
+	Scale Match	Lalao Scale
+	Scale To Fill	Scale hamenoana
+	Scale To Fit	Scale mba hifanaraka
+	Scale Width	Sakan'ny Scale
+	Scale motion effects proportionally when changing frame size	Ampifanaraho araka ny tokony ho izy ny fiantraikan'ny fihetsehana rehefa manova ny haben'ny frame
+	Scale to Frame Size	Haben'ny Frame
+	Scale to frame size	Ampifanaraho amin'ny haben'ny frame
+	Scene Edit Detection: analysing in the background (see Progress)	Scene Edit Detection: famakafakana ao ambadika (jereo ny Fandrosoana)
+	Scene Edit Detection…	Famaritana ny Scene Edit…
+	Scene:	Seho:
+	Scientific Filter	Sivana siantifika
+	Scratch Disks…	Scratch disks…
+	Scratch disk location for Captured Audio	Ny toerana misy ny kapila ho an'ny Audio Captured
+	Screen	Ecran
+	Search	Tadiavina
+	Search Bin	Fikarohana Biby
+	Search commands or keys	Fikarohana baiko na fanalahidy
+	Search effects	Fikarohana vokatry
+	Search fields	Fikarohana saha
+	Search in:	Karoka ao:
+	Search markers	Fanamafisana fikarohana
+	Search name, notes, author	Fikarohana anarana, naoty, mpanoratra
+	Search presets	Fikarohana preset
+	Search templates	Fikarohana modely
+	Search:	Fikarohana:
+	Seconds	segondra
+	Segments:	Sampana:
+	Select	Safidina
+	Select All	Safidina daholo
+	Select All Matching	Safidio ny Matching rehetra
+	Select All Project Items	Safidio ny zavatra rehetra momba ny tetikasa
+	Select Camera 1	Mifidiana Camera 1
+	Select Camera 2	Mifidiana Camera 2
+	Select Camera 3	Mifidiana Camera 3
+	Select Camera 4	Mifidiana Camera 4
+	Select Camera 5	Mifidiana Camera 5
+	Select Camera 6	Mifidiana Camera 6
+	Select Camera 7	Mifidiana Camera 7
+	Select Camera 8	Mifidiana Camera 8
+	Select Camera 9	Mifidiana Camera 9
+	Select Clip at Playhead	Safidio ny Clip ao amin'ny Playhead
+	Select Label Group	Mifidiana Label Group
+	Select Previous Clip	Safidio ny Clip teo aloha
+	Select Previous Graphic	Safidio ny sary teo aloha
+	Select Previous Layer	Fidio Layer teo aloha
+	Select Previous Panel	Safidio ny Panel teo aloha
+	Select a bin in the Project panel	Mifidiana koba ao amin'ny tontonana Project
+	Select a clip to grade	Misafidiana clip iray hanamarika
+	Select a clip to see its properties	Misafidiana clip iray hahitana ny toetrany
+	Select a clip to view its metadata.	Misafidiana clip hijerena ny metadatany.
+	Select a graphic clip, or use the Type tool (T) on the Program monitor	Mifidiana clip sary, na ampiasao ny Type Tool (T) eo amin'ny Monitor Program
+	Select a layer to edit its properties.	Misafidiana sosona iray hanovana ny toetrany.
+	Select all	Safidina daholo
+	Select all visible markers	Safidio ny marika hita maso rehetra
+	Select an item to preview it	Misafidiana singa iray hijerena azy
+	Select audio clips to edit them here	Safidio clip audio hanovana azy eto
+	Select audio clips, then click a preset to apply it.	Safidio clip audio, dia kitiho preset hampihatra izany.
+	Select items to clear	Misafidiana singa hofafana
+	Select one clip (or a linked clip) in the Timeline, or one item in the Project panel, to rename	Misafidiana clip iray (na clip mifandray) ao amin'ny Timeline, na singa iray ao amin'ny tontonana Project, hanovàna anarana
+	Select to Next Line	Safidio ny andalana manaraka
+	Select to Next Word	Safidio ny Next Word
+	Select to Previous Line	Safidio ny andalana teo aloha
+	Select to Previous Word	Safidio ny Teny teo aloha
+	Select to Segment End	Safidio ny faran'ny fizarana
+	Selected: {command}	Voafantina: {command}
+	Selection Follows Playhead	Selection manaraka Playhead
+	Selection Order	Filaharana fifantenana
+	Selection Tool	Fitaovana mifantina
+	Selection as FilmCraft Project…	Fifidianana ho FilmCraft Project…
+	Selection…	Safidy voamarika…
+	Semi-tones	Semi-tonona
+	Send Backward	Alefaso Mihemotra
+	Send exports here with Send to Queue, then start the queue.	Alefaso eto ny fanondranana miaraka amin'ny Send to Queue, dia atombohy ny filaharana.
+	Send to Back	Alefaso any aoriana
+	Send to Export Queue	Alefaso any amin'ny Export Queue
+	Send to Queue	Alefaso any amin'ny Queue
+	Send {n} Level	Alefaso {n} Level
+	Sensitivity	Fahatsapana
+	Sensitivity:	Fahatsapana:
+	Separate Audio	Audio misaraka
+	Separate Files	Files misaraka
+	Sequence	Andiana raki-tsary
+	Sequence From Clip	Sequence avy amin'ny Clip
+	Sequence Name	Anaran'ny filaharana
+	Sequence Name:	Anaran'ny filaharana:
+	Sequence Settings…	Fikirana filaharana…
+	Sequence name	Anaran'ny filaharana
+	Sequence, {w}x{h}, {fps} fps, {rate} Hz	Filaharana, {w}x{h}, {fps} fps, {rate} Hz
+	Sequence: {name}	Ampahany : {name}
+	Sequence: {settings}	Ampahany : {settings}
+	Sequence…	Andiana raki-tsary…
+	Sequentially	Misesy
+	Set Comparison Reference	Mametraha fanondro fampitahana
+	Set Creative Look	Mametraha Creative Look
+	Set Gain to:	Apetraho amin'ny:
+	Set Input LUT	Apetraho LUT
+	Set Playhead	Mametraka Playhead
+	Set Poster Frame	Mametraha Frame Poster
+	Set Project Panel View	Mametraha View Panel Project
+	Set Timecode:	Mametraka Timecode:
+	Set Transition Duration	Mametraha faharetan'ny Tetezamita
+	Set Work Area Bar In Point	Mametraha baran'ny faritry ny asa ao amin'ny Point
+	Set Work Area Bar Out Point	Mametraha teboka eo amin'ny faritry ny asa
+	Set as Default Transition	Atao ho Tetezamita Default
+	Set focus on the Timeline when performing Insert/Overwrite edits	Mametraha fifantohana amin'ny Timeline rehefa manao fanovana Insert/Overwrite
+	Set the reference to the playhead	Apetraho amin'ny lohatenin'ny playhead ny reference
+	Set to frame size	Apetraho amin'ny haben'ny frame
+	Setting	Fametrahana
+	Settings	Fikirakirana
+	Settings:	Fikirana:
+	Shadow	Aloka
+	Shadow Angle	Zoro aloka
+	Shadow Color	Loko aloka
+	Shadow Distance	Distance aloka
+	Shadow Only	Aloka ihany
+	Shadow Size	Haben'ny aloka
+	Shadows	Aloka
+	Shadows Lightness	Hazavana aloka
+	Shake	Mihozongozona
+	Shape	Endrika
+	Shape Flow	Fikoriana endrika
+	Shape Size	Haben'ny endrika
+	Shapes	Endrika
+	Shard Size	Shad Size
+	Sharp Colors	Loko maranitra
+	Sharpen	maranitra
+	Sharpen Amount	Sharpen vola
+	Shift Center To	Shift Center mankany
+	Shift clips that overlap trim point during ripple trimming	Atsipazo ny clip izay mifanipaka amin'ny teboka manapaka mandritra ny fametahana ripple
+	Shot	voatifitra
+	Shot/Take:	Mitifitra/maka:
+	Show	Aseho
+	Show "Project:" and "Bin:" in Project panel tab	Asehoy ny "Project:" sy "Bin:" ao amin'ny tabilao tontonana
+	Show Active Caption Tracks Only	Asehoy ny dian-dahatsoratra mavitrika ihany
+	Show All	Aseho daholo
+	Show All Caption Tracks	Asehoy ny dian-dahatsoratra rehetra
+	Show All Marker Colors	Asehoy ny lokon'ny marika rehetra
+	Show Audio Names	Asehoy Anarana Audio
+	Show Audio Waveform	Asehoy ny Audio Waveform
+	Show Clip Mismatch Warning dialog	Asehoy ny fifanakalozan-dresaka fampitandremana tsy mifanaraka amin'ny clip
+	Show Dot	Asehoy ny Dot
+	Show Duplicate Frame Markers	Asehoy ireo mari-pamantarana roa sosona
+	Show Event Indicator	Asehoy ny famantarana hetsika
+	Show Focus Area	Asehoy ny faritra ifantohana
+	Show Home	Asehoy ny Trano
+	Show Keyframes	Asehoy ny Keyframes
+	Show Mask	Asehoy Mask
+	Show Mask Tracker Preview	Asehoy ny Mask Tracker Preview
+	Show Multi-Camera Preview Monitor	Asehoy ny Monitor Preview Preview Multi-Camera
+	Show Next Screen	Asehoy ny efijery manaraka
+	Show Only Noise	Asehoy Ihany ny tabataba
+	Show Open Dialog	Asehoy ny Open Dialog
+	Show Previous Screen	Asehoy ny efijery teo aloha
+	Show Program Transcript	Asehoy ny Transcript Program
+	Show Project Load Error Dialog	Asehoy ny Dialog Error Load Project
+	Show Rich Tool Tips	Asehoy ny toro-hevitra momba ny fitaovana manankarena
+	Show Role	Asehoy ny anjara andraikitra
+	Show Rulers	Aseho ny fitaovam-pandrefesana
+	Show Through Edits	Asehoy amin'ny alàlan'ny fanovana
+	Show Tool Tips	Asehoy ny toro-hevitra momba ny fitaovana
+	Show Transport Controls	Asehoy ny fanaraha-maso ny fitaterana
+	Show Video Names	Asehoy Anarana Video
+	Show Video Thumbnails	Asehoy ny Thumbnails Video
+	Show Workspace Reset Warning dialog on double click	Asehoy ny fifanakalozan-dresaka fampitandremana Reset Workspace amin'ny tsindry indroa
+	Show clip names	Asehoy ny anaran'ny clip
+	Show durations	Asehoy ny faharetany
+	Show finished jobs	Asehoy ny asa vita
+	Show graphs	Asehoy ny grafika
+	Show in the Preset menu	Asehoy ao amin'ny menio Preset
+	Show or hide {color} markers	Asehoy na afeno ny marika {color}
+	Show system compatibility issues at startup	Asehoy ny olana mifanaraka amin'ny rafitra amin'ny fanombohana
+	Show the presets folder	Asehoy ny lahatahiry preset
+	Show {n}	Asehoy ny {n}
+	Show/Hide Effects and Sends	Asehoy/Afeno ny vokatra sy fandefasana
+	Show/Hide Tracks	Asehoy/Afeno ny Tracks
+	Show/Hide Tracks…	Asehoy/Afeno ny Track…
+	Show:	Asehoy:
+	Shows a report on this computer.	Mampiseho tatitra momba ity solosaina ity.
+	Shows the version, community links and credits in a FilmCraft window.	Asehoy ny dikan-teny, rohin'ny vondrom-piarahamonina ary crédit amin'ny varavarankely FilmCraft.
+	Shrink	Mihena
+	Shuttle Left	Shuttle ankavia
+	Shuttle Right	Shuttle havanana
+	Shuttle Slow Left	Shuttle miadana ankavia
+	Shuttle Slow Right	Shuttle miadana havanana
+	Shuttle Stop	Fijanonana Shuttle
+	Signal Scale	maridrefy famantarana
+	Silver Retention	Fihazonana volafotsy
+	Similarity	fitoviana
+	Simple Text	Text tsotra
+	Simplify	Manatsotra
+	Simplify Sequence…	Hamafiso ny filaharana…
+	Single-band Compressor	Compressor tarika tokana
+	Sinusoidal	Sinusoida
+	Six procedural 1080p clips with sound	Clips 1080p fomba fiasa enina misy feo
+	Size	Habe
+	Size / Opacity	Habe / Opacity
+	Slab Color	Loko slab
+	Slide	Takelaka fampisehoana
+	Slide (Legacy)	Slide (Lova)
+	Slide Clip Selection Left Five Frames	Fifantenana Slide Clip Miankavia Dimy Frames
+	Slide Clip Selection Left One Frame	Slide Clip Selection Ankavia Iray Frame
+	Slide Clip Selection Right Five Frames	Slide Clip Selection Right Dimy Frames
+	Slide Clip Selection Right One Frame	Slide Clip Selection Right Iray Frame
+	Slide Tool	Fitaovana Slide
+	Slip Clip Selection Left Five Frames	Slip Clip Selection Ankavia Dimy Frames
+	Slip Clip Selection Left One Frame	Slip Clip Selection Ankavia Iray Frame
+	Slip Clip Selection Right Five Frames	Slip Clip Selection Right Dimy Frames
+	Slip Clip Selection Right One Frame	Slip Clip Selection Right Iray Frame
+	Slip Tool	Fitaovana Slip
+	Slip: {offset} frame	Ampahany : {offset}
+	Slip: {offset} frames	Ireo singa mifandraika amin'ny {offset}
+	Slow	miadana
+	Slower Motion	Hetsika miadana kokoa
+	Small Caps	Satroka kely
+	Small Room	Efitra kely
+	Smaller	Kely kokoa
+	Smart Limit	Smart limit
+	Smooth	Malambolambo
+	Smooth Scroll	Horonan-taratasy malama
+	Smoothness	Fahasalamana
+	Snap in Program Monitor	Snap amin'ny Program Monitor
+	Snap in Timeline	Snap amin'ny Timeline
+	Snap playhead in Timeline when Snap is enabled	Snap playhead ao amin'ny Timeline rehefa alefa ny Snap
+	Snap to grid	Hiverina any amin'ny grid
+	Social Vertical 1080×1920	Ara-tsosialy mitsangana 1080 × 1920
+	Soft	Malefaka
+	Soft Clamp	Clamp malefaka
+	Soft Clip	Clip malefaka
+	Soft Edges (Best Quality)	Sisiny malefaka (kalitao tsara indrindra)
+	Soft Light	Fahazavana malefaka
+	Soft Vignette	Vignette malefaka
+	Soft Wipe	Famafana malefaka
+	Soften	Manalefaka
+	Soften Harshness	Manalefaka ny Harshness
+	Softness	Malemilemy
+	Solid	Mafy
+	Solid Colors	Loko mafy
+	Solo safe	Solo salama
+	Something went wrong while drawing the window. Your project is still open; save it to be safe.	Nisy tsy nety teo am-panaovana sary ny varavarankely. Mbola misokatra ny tetikasanao; tehirizo ho azo antoka.
+	Sort	Alahatra
+	Source	Loharano
+	Source In/Out is only 1 frame. Choose Entire Source to export the whole sequence.	Ny loharano In/Out dia frame 1 ihany. Safidio ny Loharano manontolo hanondrana ny filaharana manontolo.
+	Source Settings	Fikirana loharano
+	Source Settings…	Fikirana loharano…
+	Source channels the selected audio clips play:	Fantsona loharanon'ireo raki-peo nofantenana:
+	Source code on GitHub	Ny kaodim-paositra dia GitHub
+	Source · {name}	Loharano · {name}
+	Source:	Loharano:
+	Source: {name}	Loharano: {name}
+	Source: {name} (shared source markers)	Loharano: {name} (marika loharano iombonana)
+	Spanish	espaniola
+	Speaker	Mpandahateny
+	Speaker Angle	Angle Speaker
+	Speaker Labeling	Labeling amin'ny Speaker
+	Special	manokana
+	Speech model	Modely kabary
+	Speech-to-text turns the dialogue into editable text.	Ny lahateny amin'ny lahatsoratra dia mamadika ny fifanakalozan-kevitra ho lahatsoratra azo ovaina.
+	Speed	Haingana
+	Speed {n}%	Haingana {n}%
+	Speed/Duration…	Haingana/faharetana…
+	Speed:	Haingana:
+	Spill Suppression	Fanafoanana ny fiparitahana
+	Split	Zaraina
+	Split (Legacy)	Split (Lova)
+	Split Caption	Mizara Caption
+	Split caption at playhead	Zarao ny lohateny amin'ny playhead
+	Spread	Miparitaka
+	Spring Motion	Lohataona Hetsika
+	Square	Kianja
+	Square (Width Only)	Kianja (Sakany Ihany)
+	Square 1:1	1 efajoro: 1
+	Square Pixels (1.0)	Pixel efamira (1.0)
+	Stabilization	Stabilisation
+	Stabilize Only	Stabilize Ihany
+	Stabilize, Crop	Mampilamina, Crop
+	Stabilize, Synthesize Edges	Mampilamina, Mamorona sisiny
+	Stages	Dingana
+	Start Color	Manomboka loko
+	Start Export Queue	Atombohy ny filaharana fanondranana
+	Start Queue	Manomboka milahatra
+	Start Voice-over Recording	Atombohy ny firaketana feo
+	Start at 0	Manomboka amin'ny 0
+	Start at 1	Manomboka amin'ny 1
+	Start at Cut	Manomboka amin'ny Cut
+	Start of Ramp	Manomboka ny Ramp
+	Start with an Empty Project	Manomboka amin'ny Tetikasa Foana
+	Start:	Manomboka:
+	Start: {tc}	Manomboka: {tc}
+	Starting Intensity	Manomboka Intensity
+	Static Plates	Plates static
+	Step Back 1 Frame	Miverena 1 Frame
+	Step Back 1 Frame (Left)	Mihemotra 1 Frame (ankavia)
+	Step Back Five Frames	Dingana Mihemotra Five Frames
+	Step Back One Frame	Miverena indray Frame iray
+	Step Forward 1 Frame	Mandrosoa 1 Frame
+	Step Forward 1 Frame (Right)	Mandrosoa 1 Frame (Ankavanana)
+	Step Forward Five Frames	Mandrosoa Five Frames
+	Step Forward One Frame	Mandrosoa Frame iray
+	Step forward/back many	Mandrosoa / mihemotra maro
+	Stereo Imagery	Sary stereo
+	Stereo Phasing	Stereo Phase
+	Stereoscopic - Over/Under	Stereoscopic - Ambony/Ambany
+	Stereoscopic - Side by Side	Stereoscopic - Mifanila
+	Still	Na izany aza
+	Still Image Default Duration	Sary mbola tsy maharitra maharitra
+	Stone Church	Fiangonana vato
+	Stop	Atsahatra
+	Stop Export Queue	Atsaharo ny filaharana fanondranana
+	Stop Multi-Camera Recording	Atsaharo ny fandraketana fakantsary marobe
+	Stop Voice-over Recording	Atsaharo ny firaketana feo
+	Stop tracking	Atsaharo ny fanaraha-maso
+	Stopband Attenuation	Stopband attenuation
+	Straight Color	Loko mahitsy
+	Strength	Hery
+	Stretch	Manenjana
+	Stretch Gradient to Fit	Ampitomboy ny gradient mba hifanaraka
+	Stretch Map to Fit	Ahitsio Sarintany mba hifanaraka
+	Stretch To Fill	Manenjana mba hameno
+	Stretch Width or Height	Manenjana sakany na haavony
+	Stretch Wipe	Famafana mihinjitra
+	Stretch to Fit Frame	Ampifanaraho amin'ny Frame
+	Strikethrough	Soratra voatsipika afovoany
+	Strobe Color	Loko Strobe
+	Strobe Duration (secs)	Faharetan'ny Strobe (sg)
+	Strobe Period (secs)	Vanim-potoana Strobe (seg)
+	Stroke 2	Ampahany 2
+	Stroke 2 Color	Vidin'ny 2
+	Stroke 2 Type	Ampahany 2
+	Stroke 2 Width	Vidin'ny 2
+	Stroke Color	Loko Stroke
+	Stroke Length (secs)	Halavan'ny kapoka (sg)
+	Stroke Only	Stroke Ihany
+	Stroke Type	Karazan-kapoka
+	Stroke Width	Sakan'ny Stroke
+	Stroke line cap	Satroka tsipika tsipika
+	Stroke line join	Ampifandraiso amin'ny tsipika tsipika
+	Style	Fomba
+	Subclip End	Famaranana Subclip
+	Subclip Start	Manomboka Subclip
+	Subclip: {name}	Ampahany : {name}
+	Subtract	Analana
+	Sum multichannel outputs to mono in Source Monitor	Ampifanaraho amin'ny mono ao amin'ny Source Monitor
+	Summary	Famintinana
+	Super Narrow	Super Tery
+	Surface Material	Fitaovana ambonin'ny tany
+	Surround Reverb	Reverb manodidina
+	Swap Channels	Ampifamadiho ny fantsona
+	Swivel	Mihodina
+	Sync Voice-over Capture	Ampifanaraho ny fakàna feo
+	Sync with system	Ampifanaraho amin'ny rafitra
+	Synchronize Clips	Ampifanaraho ny Clips
+	Synchronized {n} clip group(s)	Vondrona clip {n} synchronized
+	Synchronized {n} clip group(s). {skipped} clip(s) left in place because their audio did not match.	Vondrona clip {n} synchronized. {skipped} clip(s) tavela amin'ny toerany satria tsy nifanaraka ny feony.
+	Synchronize…	Ampifanaraho…
+	System Compatibility Report…	Tatitra mifanaraka amin'ny rafitra…
+	System color picker unavailable: {error}	Tsy misy ny mpifidy lokon'ny rafitra: {error}
+	TIFF Sequence	Ny fiovan'ny TIFF
+	Table	Tabilao
+	Tag Color	Loko tenifototra
+	Tape Name	Anaran'ny kasety
+	Tape Name:	Anaran'ny kasety:
+	Target Aspect	Lafiny tanjona
+	Target Color	Loko kendrena
+	Target Duration:	Faharetana kendrena:
+	Target Field of View	Seha-pijery kendrena
+	Teal Shadows, Warm Skin	Aloka Teal, Hoditra mafana
+	Technical	Teknika
+	Telephone	telefaonina
+	Template Name:	Anaran'ny template:
+	Temporal Interpolation	Interpolation ara-potoana
+	Text	Soratra
+	Text (graphics and captions)	Lahatsoratra (sary sy lohateny)
+	Text Box Height	Haavo Boatin-tsoratra
+	Text Box Width	Sakan'ny boaty lahatsoratra
+	Text Color	Lokon’ny soratra
+	Text Layer Type	Karazana sosona lahatsoratra
+	The clip's effects changed while the LUT was chosen; the LUT was not set.	Niova ny fiantraikan'ny clip raha voafidy ny LUT; ny LUT dia tsy napetraka.
+	The control server is disabled: FILMCRAFT_CONTROL_TOKEN must contain 64 random hex characters (see docs/control-protocol.md)	Ny mpizara fanaraha-maso dia kilemaina: FILMCRAFT_CONTROL_TOKEN dia tsy maintsy misy 64 kisendrasendra tarehin-tsoratra (jereo docs/control-protocol.md)
+	The default graphics are used from the next start.	Ny kisary default dia ampiasaina amin'ny fanombohana manaraka.
+	The language changed but could not be saved: {e}	Niova ny fiteny fa tsy azo tehirizina: {e}
+	The media cache holds render previews of unsaved projects and other files FilmCraft can recreate. Deleting them is always safe; FilmCraft rebuilds them as needed.	Ny cache media dia mitazona ny fijerin'ny tetikasa tsy voavonjy sy ny rakitra hafa azon'ny FilmCraft amboarina. Ny famafana azy ireo dia azo antoka foana; FilmCraft dia manangana azy ireo araka izay ilaina.
+	The project had not been saved yet.	Mbola tsy voavonjy ilay tetikasa.
+	The selected clips have different audio types. Assign one type to edit them together.	Ny clip voafantina dia manana karazana feo samihafa. Manendre karazana iray hanitsiana azy ireo miaraka.
+	The sequence has no caption track.	Tsy misy rindran-tsoratra ny filaharana.
+	Thickness	hateviny
+	This build has no speech-to-text; import a transcript with transcript.set.	Ity fananganana ity dia tsy misy lahateny amin'ny lahatsoratra; manafatra dika mitovy amin'ny transcript.set.
+	This clip does not match the sequence settings.	Ity clip ity dia tsy mifanaraka amin'ny firafitry ny filaharana.
+	Threshold	tokonam-baravarana
+	Thumbnail Size Next	Haben'ny Thumbnail Manaraka
+	Thumbnail Size Previous	Haben'ny Thumbnail Teo aloha
+	Thumbnail View	Fijery Thumbnail
+	Thumbnail controls for all pointing devices	Ny fanaraha-maso ny thumbnail ho an'ny fitaovana fanondro rehetra
+	Thumbnails show effects applied	Ny thumbnails dia mampiseho fiantraikany nampiharina
+	Ticker – Crawl	Ticker - Crawl
+	Tilt	Mitongilana
+	Tilt (X Axis)	Mitongilana (Axis X)
+	Time	Ora
+	Time Interpolation	Fanelanelanana ny fotoana
+	Time and Pitch	Time sy Pitch
+	Time is outside the supported range	Ny fotoana dia ivelan'ny faritra tohanana
+	Timebase:	Fotoam-potoana:
+	Timeline	Filaharan’ny fotoana
+	Timeline Display Settings	Fikirana fampisehoana an-tsarimihetsika
+	Timeline Playback Auto-Scrolling	Timeline Playback Auto-scrolling
+	Timeline: (no sequences)	Timeline: (tsy misy filaharana)
+	Timeline…	Filaharan’ny fotoana…
+	Tint Color	Loko miloko
+	Tint:	loko:
+	Title	Lohateny
+	Title Color	Lokon'ny lohateny
+	Title Safe Area	Lohateny Faritra azo antoka
+	Title Size	Haben'ny lohateny
+	Title – Boxed	Lohateny – Boxed
+	Title – Centered	Lohateny - Foibe
+	Titles	Lohateny
+	To {name}	Ny {name}
+	Toggle All Audio Targets	Ampifamadiho ny tanjona audio rehetra
+	Toggle All Video Targets	Ampifamadiho ny tanjona amin'ny horonan-tsary rehetra
+	Toggle Audio During Scrubbing	Toggle Audio mandritra ny Scrubbing
+	Toggle Color Grading Section	Ampifamadiho ny fizarana fandokoana loko
+	Toggle Full Screen	Ampifamadiho ny efijery feno
+	Toggle Mute for All Targeted Audio Tracks	Toggle moana ho an'ny rindran-peo rehetra kendrena
+	Toggle Proxies	Toggle proxy
+	Toggle Solo for All Targeted Audio Tracks	Toggle Solo ho an'ny rindran-peo rehetra kendrena
+	Toggle Target Video 1	Toggle Video Target 1
+	Toggle Target Video 2	Toggle Video Target 2
+	Toggle Target Video 3	Toggle Video Target 3
+	Toggle Target Video 4	Toggle Video Target 4
+	Toggle Target Video 5	Toggle Video Target 5
+	Toggle Target Video 6	Toggle Video Target 6
+	Toggle Target Video 7	Toggle Video Target 7
+	Toggle Target Video 8	Toggle Video Target 8
+	Toggle Track Output for All Targeted Video Tracks	Toggle Track Output ho an'ny Video Tracks rehetra
+	Toggle Trim Type	Toggle karazana Trim
+	Tolerance	Fandeferana
+	Top	Ambony
+	Top Center	Ambony afovoany
+	Top Left	Ambony havia
+	Top Right	Ambony havanana
+	Total Duration	Faharetana tanteraka
+	Track Keyframes	Araho ny Keyframes
+	Track Selected Mask	Araho saron-tava voafantina
+	Track selected mask backward	Araho mihemotra ny saron-tava voafantina
+	Track selected mask backward 1 frame	Araho ny saron-tava voafantina mihemotra 1 frame
+	Track selected mask forward	Araho mandroso ny saron-tava voafantina
+	Track selected mask forward 1 frame	Araho ny saron-tava voafantina mandroso 1 frame
+	Track type	Karazan-dalana
+	Tracking	Fanaraha-maso
+	Tracking method: {method}	Fomba fanaraha-maso: {method}
+	Transcribe	Mandika
+	Transcribe Sequence	Fandikana ny filaharana
+	Transcribe Sequence…	Adikao ny filaharan'ny…
+	Transcribe sequence	Mandika ny filaharana
+	Transcribe…	Soraty…
+	Transience	Fandalovana
+	Transition Completion	Fahavitan'ny Tetezamita
+	Transition Softness	Tetezamita malefaka
+	Transitions	Tetezamita
+	Transmit Multi-Camera View	Mandefa Fijerena Fakan-tsary marobe
+	Transparency	Mangarahara
+	Transparency Grid	Grid mangarahara
+	Transparent Video…	Horonantsary mangarahara…
+	Trash	Fako
+	Triangle	telozoro
+	Trim Backward Many	Trim Backward Maro
+	Trim Forward	Trim forward
+	Trim Forward Many	Trim Forward Maro
+	Trim Next Edit to Playhead	Hetezo ny fanovana manaraka amin'ny Playhead
+	Trim Out	Hetezo
+	Trim Previous Edit to Playhead	Hetezo ny fanovana teo aloha amin'ny Playhead
+	Trim audio files	Tapaho ny rakitra audio
+	Trimming	trimming
+	Trim…	Tapaho…
+	True Peak Limit	Tena fetra ambony indrindra
+	Turbulent	Mikorontana
+	Turbulent Displace	Displace mikorontana
+	Turbulent Sharp	Sharp mikorontana
+	Turbulent Smooth	Mikorontan-tsaina
+	Turbulent Smoother	Mikorontana kokoa
+	Turn on animation and add keyframe	Alefaso ny animation ary ampio frame key
+	Twirl (Legacy)	Twirl (Lova)
+	Twist	manodinkodina
+	Type	Karazana
+	Type a shortcut… (Esc cancels)	Manorata hitsin-dàlana… (Esc hanafoana)
+	Type:	Karazana:
+	Typewriter	milina fanoratana
+	UI Scale	Ampahany UI
+	Uncompressed (PCM)	Tsy voatsindry (PCM)
+	Underline	Tsipika ambany
+	Undo	Foanana
+	Undock Panel	Esory ny Panel
+	Ungroup	Esorina ny vondrona
+	Uniform Scale	Mizana fanamiana
+	Uniform Spacing	Fanamafisana ny elanelana
+	Universal Counting Leader…	Mpitarika fanisana iraisam-pirenena…
+	Unlink	Esory ny rohy
+	Unreadable	Tsy azo vakina
+	Unrendered: render to play back in real time	Tsy voadika: avereno hilalao amin'ny fotoana tena izy
+	Unrendered: should play back in real time	Tsy navoaka: tokony hilalao amin'ny fotoana tena izy
+	Unstack Clips	Esory ny Clips
+	Untagged	Tsy voamarika
+	Untitled	Tsy misy lohateny
+	Untitled Workspace	Workspace tsy misy lohateny
+	Up One Level	Miakatra iray
+	Up one level	Miakatra iray
+	Update Metadata	Fanavaozana ny Metadata
+	Update Metadata…	Fanavaozana ny Metadata…
+	Update it at least every	Havaozy izany farafaharatsiny isaky ny misy
+	Update timeline dynamically during ripple edits.	Havaozy amin'ny fomba mavitrika ny fandaharam-potoana mandritra ny fanovana ripple.
+	Upgrade Caption to Graphic	Hatsarao ny Caption ho Graphic
+	Upgrade to Source Graphic	Havaozina ho Source Graphic
+	Upper First	Ambony Voalohany
+	Upper Frequency	Frequency ambony
+	Upper Left	Ambony ankavia
+	Upper Right	Ambony havanana
+	Use Color Noise	Mampiasà Color Noise
+	Use Default Graphics	Mampiasà Graphics Default
+	Use Effect Shutter Angle	Ampiasao Effect Shutter Angle
+	Use End Color	Ampiasao ny loko farany
+	Use File	Ampiasao ny File
+	Use Glow Color	Mampiasà loko mamirapiratra
+	Use Maximum Render Quality	Ampiasao ny kalitaon'ny famandrihana ambony indrindra
+	Use Media Source	Ampiasao ny Media Source
+	Use Tint Color	Ampiasao ny loko Tint
+	Use file metadata	Ampiasao ny metadata rakitra
+	Use the file's timecode	Ampiasao ny kaody fotoanan'ny rakitra
+	User	mpampiasa
+	User Order	baikon'ny mpampiasa
+	VHS Damage	VHS fahasimbana
+	VR Color Gradients	VR loko gradients
+	VR Plane to Sphere	VR fiaramanidina mankany amin'ny Sphere
+	Validate Content Credentials on import	Hamarino ny fahazoan-dàlana votoaty amin'ny fanafarana
+	Value	Sanda
+	Venetian Blinds	Jamba Venetiana
+	Version	Kinova
+	Version {version}	Kinova {version}
+	Vertical	Mitsangana
+	Vertical 4:5	4 mitsangana: 5
+	Vertical 9:16	9 mitsangana: 16
+	Vertical Alignment	Alignment mitsangana
+	Vertical Blocks	Blocks mitsangana
+	Vertical Displacement	Fifindrana mitsangana
+	Vertical Flip	Atsimbadiho mitsangana
+	Vertical Margin	Sisiny mitsangana
+	Vertical Text	Soratra mitsangana
+	Vertical Type Tool	Fitaovana karazana mitsangana
+	Very Narrow	Tena tery
+	Video	Lahatsary
+	Video 1	Vidin'ny 1
+	Video 2	Vidin'ny 2
+	Video 3	Vidin'ny 3
+	Video 4	Vidin'ny 4
+	Video 5	Vidin'ny 5
+	Video 6	Vidin'ny 6
+	Video 7	Vidin'ny 7
+	Video 8	Vidin'ny 8
+	Video Duration	Faharetan'ny horonan-tsary
+	Video Limiter	Video limiter
+	Video Names	Anarana Video
+	Video Only	Video Ihany
+	Video Options	Safidy Video
+	Video Out	Vidéo nivoaka
+	Video Previews:	Vidéo mialoha:
+	Video Rendering and Playback	Famerenana sy Playback Video
+	Video Scopes	Fitaovam-pandrefesana ny famantarana lahatsary
+	Video Thumbnails	Vidéo Thumbnails
+	Video Transition Default Duration	Video Tetezamita Faharetan'ny Default
+	Video Transitions	Video Tetezamita
+	Video Usage	Fampiasana Video
+	Video Usage: {vu}  Audio Usage: {au}	Fampiasana horonan-tsary: {vu} Fampiasa Audio: {au}
+	Video and Audio	Video sy Audio
+	Video and Audio Waveform Split	Fizarana onjam-peo sy horonan-tsary
+	Video and Waveform	Video sy onjam-peo
+	Video effects	Vokatra video
+	View	Fijery
+	Vivid Light	Fahazavana Vividy
+	Vocal Enhancer	Enhancer vocal
+	Voice	Feo
+	Voice in a Hall	Feo ao anaty Efitrano
+	Voice-Over Record Settings	Fikirana Voice-Over Record
+	Voice-Over Record Settings…	Fikirana firaketana amin'ny feo…
+	Voice-over record (right-click: Voice-Over Record Settings…)	Firaketana an-tsoratra (tsindrio havanana: Fikirana firaketana amin'ny feo…)
+	Voice-over recorded: {p}	Voice-over voarakitra: {p}
+	Voice-over recording stopped (nothing recorded)	Nijanona ny firaketana an-tsoratra (tsy nisy voarakitra)
+	Voice-over take discarded	Feo-over take ariana
+	Volume	Boky
+	Volume (drag; double-click: 0 dB)	Volabe (tarika; tsindrio indroa: 0 dB)
+	Volumetric Rays	Taratra volumetric
+	Warm Film	Sarimihetsika mafana
+	Warm Room	Efitrano mafana
+	Warm Voice	Feo mafana
+	Warm highlights, brown shadows	Misongadina mafana, aloka volontsôkôlà
+	Warm print stock with gentle roll-off	Taratasy vita pirinty mafana miaraka amin'ny fihodinana malefaka
+	Warm, soft late-afternoon light	Jiro mafana sy malefaka amin'ny tolakandro
+	Warning	Fampitandremana
+	Warnings and Errors	Fampitandremana sy lesoka
+	Wave	Onja
+	Wave Height	Haavo onja
+	Wave Speed	Haingana onja
+	Wave Width	Sakan'ny onja
+	Waveform	onjam-peo
+	Waveform (Luma)	onja (Luma)
+	Waveform (RGB)	onja (RGB)
+	Waveform ({kind})	onja ({kind})
+	Waveform Type	Karazana onja
+	Wavelength	halavan'ny onjam-peo
+	Web Link	Rohy tranonkala
+	Wet	lena
+	When Opening a Project	Rehefa manokatra tetikasa
+	When enabled, GIF transparency is on/off: alpha below 128 is transparent; 128 and above is opaque.	Rehefa alefa dia mandeha/efa ny mangarahara GIF: mangarahara ny alpha eo ambanin'ny 128; 128 sy ambony dia manjavozavo.
+	Whip	karavasy
+	Whip (Legacy)	Karavasy (Lova)
+	Whisper base (balanced)	Base bitsika (mandanjalanja)
+	Whisper small (most accurate)	Mibitsika kely (marina indrindra)
+	Whisper tiny (fastest)	Bitsika kely (faingana indrindra)
+	White Is High	Avo ny fotsy
+	White balance:	Mifandanja fotsy:
+	White/Black	Fotsy/mainty
+	Wide gamut color (composite in BT.2020)	Loko gamut midadasika (mitambatra amin'ny BT.2020)
+	Width	Sakany
+	Width:	sakany:
+	Window	Varavarankely
+	Wipe	fafao
+	Without keyframes	Tsy misy keyframes
+	Work Area	Toerana fiasana
+	Work Area Bar	Toeram-piasana Bar
+	Working Color Space	Espace loko miasa
+	Working Color Space:	Toerana loko miasa:
+	Workspaces	Toeram-piasana
+	Write	Manorata
+	Write Automation	Manorata Automation
+	Write XMP ID to files on import	Soraty ny ID XMP ho rakitra amin'ny fanafarana
+	Write clip markers to XMP	Manorata marika clip ho XMP
+	Write keyframes	Manorata keyframes
+	Write the metadata of the selected clip(s) ({n}) to XMP files next to their media?	Soraty eo akaikin'ny fampahalalam-baovaon'izy ireo ny metadata-n'ireo clip voafantina ({n}) mankany amin'ny rakitra XMP?
+	Write-on	Soraty
+	X Rotation	X fihodinana
+	Y Rotation	Y Fihodinana
+	Yellow	Mavo
+	Yellow-green highlights and blue-lifted shadows from crossed channel curves	Misongadina misongadina mavo-maitso sy aloka manainga manga avy amin'ny fiolahana fantsona miampita
+	Yes	Eny
+	Z Position	Z toerana
+	Z Rotation	Z fihodinana
+	ZIP (16 scan lines)	ZIP (16 scan tsipika)
+	Zoom	Fampiova haben’ny fijery
+	Zoom Amount	Haavo Zoom
+	Zoom Blur	Manjavozavo Zoom
+	Zoom In	Alehibehazina ny fijery
+	Zoom Out	Ahena ny haben’ny fijery
+	Zoom Program Monitor to 100%	Zoom Program Monitor ho 100%
+	Zoom Program Monitor to Fit	Zoom Program Monitor mba hifanaraka
+	Zoom Source Monitor to 100%	Zoom Source Monitor mankany 100%
+	Zoom Source Monitor to Fit	Zoom Source Monitor mba hifanaraka
+	Zoom Tool	Fitaovana Zoom
+	Zoom to Sequence	Zoom mankany amin'ny filaharana
+	at the media limit	amin'ny fetran'ny media
+	bin must be a Project bin id, not {value}	bin dia tokony ho Project bin id, fa tsy {value}
+	days	andro
+	first marker	marika voalohany
+	horizontal	Marindrano
+	integrated GPU	Integrated GPU
+	just now	Vao teo
+	lowest (V1…)	ambany indrindra (V1…)
+	milliseconds	milisegondra
+	minute(s)	minitra
+	no Chinese font is installed on this system; the interface stays in English	tsy misy endritsoratra sinoa napetraka amin'ity rafitra ity; mijanona amin'ny teny anglisy ny interface
+	no GPU adapter: the CPU compositor is used	tsy misy adapter GPU: ny compositor CPU no ampiasaina
+	no Japanese font is installed on this system; the interface stays in English	tsy misy endritsoratra japoney napetraka amin'ity rafitra ity; mijanona amin'ny teny anglisy ny interface
+	no Korean font is installed on this system; the interface stays in English	tsy misy endritsoratra koreana napetraka amin'ity rafitra ity; mijanona amin'ny teny anglisy ny interface
+	not available in this session	tsy misy amin'ity fivoriana ity
+	out	mivoaka
+	second(s)	segondra
+	seconds	segondra
+	software rendering	famandrihana rindrambaiko
+	vertical	Mitsangana
+	with:	miaraka amin'ny:
+	{active} (modified)	{active} (novaina)
+	{added} added to the export queue	{added} dia nanampy tamin'ny filaharana fanondranana
+	{added} added to the export queue, {skipped} skipped: {details}	{added} nampidirina tao amin'ny filaharana fanondranana, {skipped} nitsambikina: {details}
+	{category} · My Template	{category} · Ny Modeliko
+	{codec} · {rate} Hz · {n} channel(s)	{codec} · {rate} Hz · {n} fantsona (s)
+	{count} selected	{count} voafantina
+	{first} - Merged	{first} - Tambatra
+	{first} Multicam	Ampahany {first} Multicam
+	{fps} fps · {n} frames queued	{fps} fps · {n} filaharana
+	{frames} frames ({seconds} s)	Sary {frames} ({seconds} s)
+	{f} (missing)	{f} (tsy misy)
+	{key} can't be used as a shortcut	{key} dia tsy azo ampiasaina ho hitsin-dàlana
+	{mode} · no clip	{mode} · tsy misy clip
+	{mode} · no sequence	{mode} · tsy misy filaharana
+	{name} (Modified)	{name} (novaina)
+	{name} (Simplified)	{name} (tsotra)
+	{name} (copy)	{name} (dika)
+	{name} (user)	{name} (mpampiasa)
+	{name} - Edited	{name} - Namboarina
+	{name} already exists, so nothing was exported. To replace it, choose it in the save dialog.	{name} efa misy, ka tsy nisy naondrana. Mba hanoloana azy dia fidio ao amin'ny fifanakalozan-kevitra tehirizina.
+	{n} Color	Ampahany {n}
+	{n} Font	Ampahany {n}
+	{n} Position	Sary {n}
+	{n} Size	Ny haben'ny {n}
+	{n} clip(s) can't find their media. Locate them, search a folder, or leave them offline.	{n} clip(s) tsy mahita ny mediany. Tadiavo izy ireo, karohy lahatahiry iray, na avelao any ivelan'ny Internet.
+	{n} clip(s) selected.	{n} clip(s) voafantina.
+	{n} clip(s) selected; the clip on the reference track stays put.	{n} clip(s) voafantina; mijanona ny clip eo amin'ny làlam-pandrefesana.
+	{n} editable properties	{n} fananana azo ovaina
+	{n} files	Takelaka data {n}
+	{n} h ago	{n} ora lasa
+	{n} items	Ampahany {n}
+	{n} min ago	{n} minitra lasa
+	{n} s ago	{n} s lasa izay
+	{n} sessions have unsaved changes:	{n} misy fiovana tsy voatahiry:
+	{n}. (empty)	{n}. (foana)
+	{panel} Panel	Ampahany {panel}
+	{panel} — coming in a later milestone	{panel} - tonga amin'ny dingana manaraka
+	{rate} fps Drop-Frame Timecode	{rate} fps Daty-Frame Timecode
+	{rate} fps Non Drop-Frame Timecode	{rate} fps kaody foto-fotoana tsy mitete
+	{rate} frames/second	Sary {rate}/sego
+	{sel} of {total} items selected	{sel} amin'ny {total} voafantina
+	{tc}  Chapter	Ampahany {tc}
+	{total} items	Ampahany {total}
+	“{file}” already exists in “{folder}”. Do you want to replace it?	"{file}" dia efa misy ao amin'ny "{folder}". Te hanolo azy ve ianao?
+	● Recording	● Fandraketana
+	✔ matches	✔ lalao
+	✔ same file	✔ mitovy ny rakitra
+	✖ different file	✖ rakitra samihafa

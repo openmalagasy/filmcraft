@@ -22,6 +22,7 @@ iconography, images or other Adobe assets; open licences only; every asset attri
 | `crates/ui-egui/src/i18n/zh-tw.tsv` | FilmCraft contributors | Original work: AI-assisted Taiwan Traditional Chinese interface translations | MIT OR Apache-2.0 |
 | `crates/ui-egui/src/i18n/cs.tsv` | FilmCraft contributors | Original work: AI-assisted Czech interface translations; not yet proofread by a native speaker | MIT OR Apache-2.0 |
 | `crates/ui-egui/src/i18n/fr.tsv` | FilmCraft contributors | Original work: clean-room French interface translations | MIT OR Apache-2.0 |
+| `crates/ui-egui/src/i18n/mg.tsv` | FilmCraft and Craft i18n contributors | Machine-assisted draft from English FilmCraft labels, reusing Malagasy terminology from [Craft i18n](https://github.com/openmalagasy/craft-i18n/tree/4b1872b9642f28a0e409c62fd56e029b4d9a424c/locales/mg) and [GridCraft](https://github.com/openmalagasy/gridcraft/blob/a5953b1f/crates/ui-egui/src/i18n/mg.rs) | MIT OR Apache-2.0 |
 | `crates/ui-egui/src/i18n/pl.tsv` | FilmCraft contributors | Original work: clean-room Polish interface translations | MIT OR Apache-2.0 |
 | `crates/ui-egui/src/i18n/pt-br.tsv` | FilmCraft contributors | Original work: clean-room Brazilian Portuguese interface translations | MIT OR Apache-2.0 |
 | `crates/ui-egui/src/i18n/bs.tsv` | FilmCraft contributors | Original work: AI-assisted clean-room Bosnian interface translations, not yet native-reviewed | MIT OR Apache-2.0 |
